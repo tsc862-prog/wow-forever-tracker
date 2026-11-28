@@ -469,6 +469,8 @@
       "achievements": {
         "61989": "Novice Hunter",
         "62021": "Journeyman Engineer",
+        "627": "Explore Dun Morogh",
+        "765": "Explore Badlands",
         "778": "Explore Duskwood",
         "779": "Explore Loch Modan",
         "780": "Explore Redridge Mountains",
@@ -512,7 +514,9 @@
       "earned_achievements": [
         "Explore Duskwood",
         "Explore Thousand Needles",
-        "Explore Wetlands"
+        "Explore Wetlands",
+        "Explore Badlands",
+        "Explore Dun Morogh"
       ],
       "gear": {
         "12988": {
@@ -552,14 +556,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795829748000,
-      "level": 40,
+      "last_login": 1795893665000,
+      "level": 41,
       "professions": {
         "Cooking": 88,
         "Engineering": 207,
         "First Aid": 175,
         "Fishing": 20,
-        "Mining": 228
+        "Mining": 249
       },
       "race": "Dwarf",
       "raids": {},
@@ -576,17 +580,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -6650,
+          "raw": -7025,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1125,
+          "raw": 1250,
           "tier": 3
         },
         "Brotherhood of the Horse": {
           "name": "Neutral",
-          "raw": 1741,
+          "raw": 1861,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -596,37 +600,37 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 7791,
+          "raw": 7853,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1102,
+          "raw": 1190,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1347,
+          "raw": 1435,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 12327,
+          "raw": 12390,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 17016,
+          "raw": 17266,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1462,
+          "raw": 1550,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1177,
+          "raw": 1315,
           "tier": 3
         },
         "Silverwing Sentinels": {
@@ -636,7 +640,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 14211,
+          "raw": 14273,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -649,18 +653,18 @@
       "stats": {
         "critters": 33,
         "deaths": 50,
-        "drinks": 151,
-        "flights": 109,
-        "food": 89,
-        "health_potions": 43,
-        "hearths": 26,
+        "drinks": 159,
+        "flights": 118,
+        "food": 94,
+        "health_potions": 46,
+        "hearths": 31,
         "honorable_kills": 52,
-        "killing_blows": 2999,
+        "killing_blows": 3242,
         "mana_potions": 8,
-        "mobs": 5221,
-        "quests": 426
+        "mobs": 5445,
+        "quests": 441
       },
-      "xp": 45231
+      "xp": 32317
     }
   },
   "group": {},
@@ -669,6 +673,8 @@
       "achievements": {
         "61989": "Novice Hunter",
         "62021": "Journeyman Engineer",
+        "627": "Explore Dun Morogh",
+        "765": "Explore Badlands",
         "778": "Explore Duskwood",
         "779": "Explore Loch Modan",
         "780": "Explore Redridge Mountains",
@@ -676,6 +682,7 @@
         "846": "Explore Thousand Needles"
       },
       "mounts": {
+        "24": "White Ram",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
