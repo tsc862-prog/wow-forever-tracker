@@ -478,6 +478,11 @@
         "846": "Explore Thousand Needles"
       },
       "boss_kills": {
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -503,10 +508,20 @@
           "count": 1,
           "instance": "Deadmines"
         },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 1,
+          "instance": "Ruins of Lordaeron"
+        },
         "63573": {
           "boss": "Durgen Dirgehammer",
           "count": 1,
           "instance": "Hall of Thanes"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Hunter",
@@ -556,7 +571,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795920608000,
+      "last_login": 1795956163000,
       "level": 41,
       "professions": {
         "Cooking": 88,
@@ -623,6 +638,11 @@
           "raw": 17266,
           "tier": 5
         },
+        "Kirin Tor": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Powderfuse": {
           "name": "Neutral",
           "raw": 1550,
@@ -651,20 +671,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 39,
-        "deaths": 50,
-        "drinks": 167,
-        "flights": 119,
-        "food": 95,
-        "health_potions": 47,
-        "hearths": 31,
+        "critters": 41,
+        "deaths": 53,
+        "drinks": 203,
+        "flights": 123,
+        "food": 101,
+        "health_potions": 48,
+        "hearths": 33,
         "honorable_kills": 52,
-        "killing_blows": 3292,
+        "killing_blows": 3549,
         "mana_potions": 8,
-        "mobs": 5583,
-        "quests": 441
+        "mobs": 6014,
+        "quests": 442
       },
-      "xp": 39319
+      "xp": 58758
     }
   },
   "group": {},
