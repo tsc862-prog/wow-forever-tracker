@@ -556,7 +556,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795905077000,
+      "last_login": 1795920608000,
       "level": 41,
       "professions": {
         "Cooking": 88,
@@ -651,20 +651,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 33,
+        "critters": 39,
         "deaths": 50,
-        "drinks": 159,
+        "drinks": 167,
         "flights": 119,
-        "food": 94,
-        "health_potions": 46,
+        "food": 95,
+        "health_potions": 47,
         "hearths": 31,
         "honorable_kills": 52,
-        "killing_blows": 3242,
+        "killing_blows": 3292,
         "mana_potions": 8,
-        "mobs": 5445,
+        "mobs": 5583,
         "quests": 441
       },
-      "xp": 32317
+      "xp": 39319
     }
   },
   "group": {},
