@@ -524,10 +524,20 @@
           "count": 1,
           "instance": "Ruins of Lordaeron"
         },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 2,
+          "instance": "City of Dalaran"
+        },
         "63573": {
           "boss": "Durgen Dirgehammer",
           "count": 1,
           "instance": "Hall of Thanes"
+        },
+        "63589": {
+          "boss": "Lyn the Ignored",
+          "count": 1,
+          "instance": "City of Dalaran"
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
@@ -583,7 +593,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795992633000,
+      "last_login": 1796080813000,
       "level": 41,
       "professions": {
         "Cooking": 88,
@@ -650,6 +660,11 @@
           "raw": 17266,
           "tier": 5
         },
+        "Kirin Tor": {
+          "name": "Neutral",
+          "raw": 378,
+          "tier": 3
+        },
         "Powderfuse": {
           "name": "Neutral",
           "raw": 1550,
@@ -680,18 +695,18 @@
       "stats": {
         "critters": 59,
         "deaths": 53,
-        "drinks": 207,
-        "flights": 125,
+        "drinks": 209,
+        "flights": 127,
         "food": 101,
         "health_potions": 48,
-        "hearths": 34,
+        "hearths": 35,
         "honorable_kills": 52,
-        "killing_blows": 3726,
+        "killing_blows": 3820,
         "mana_potions": 8,
-        "mobs": 6410,
-        "quests": 442
+        "mobs": 6700,
+        "quests": 444
       },
-      "xp": 58954
+      "xp": 69964
     }
   },
   "group": {},
