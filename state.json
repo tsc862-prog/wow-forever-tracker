@@ -476,6 +476,7 @@
         "61989": "Novice Hunter",
         "62021": "Journeyman Engineer",
         "62031": "Novice Spelunker",
+        "62354": "Explore Riverglades",
         "627": "Explore Dun Morogh",
         "765": "Explore Badlands",
         "778": "Explore Duskwood",
@@ -559,7 +560,8 @@
         "Explore Wetlands",
         "Explore Badlands",
         "Explore Dun Morogh",
-        "Novice Spelunker"
+        "Novice Spelunker",
+        "Explore Riverglades"
       ],
       "gear": {
         "12988": {
@@ -599,14 +601,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796080813000,
-      "level": 41,
+      "last_login": 1796111530000,
+      "level": 44,
       "professions": {
         "Cooking": 88,
         "Engineering": 207,
         "First Aid": 175,
         "Fishing": 20,
-        "Mining": 249
+        "Mining": 251
       },
       "race": "Dwarf",
       "raids": {},
@@ -628,13 +630,13 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1250,
+          "raw": 2075,
           "tier": 3
         },
         "Brotherhood of the Horse": {
-          "name": "Neutral",
-          "raw": 1861,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5566,
+          "tier": 4
         },
         "Darkmoon Faire": {
           "name": "Neutral",
@@ -643,27 +645,27 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 7853,
+          "raw": 7916,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1190,
+          "raw": 2015,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1435,
+          "raw": 2260,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 12390,
+          "raw": 12452,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 17266,
+          "raw": 17328,
           "tier": 5
         },
         "Kirin Tor": {
@@ -672,13 +674,13 @@
           "tier": 3
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 1550,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3200,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1315,
+          "raw": 2140,
           "tier": 3
         },
         "Silverwing Sentinels": {
@@ -688,7 +690,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 14273,
+          "raw": 14523,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -699,20 +701,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 59,
-        "deaths": 53,
-        "drinks": 209,
-        "flights": 127,
-        "food": 101,
-        "health_potions": 48,
-        "hearths": 35,
+        "critters": 65,
+        "deaths": 55,
+        "drinks": 220,
+        "flights": 129,
+        "food": 104,
+        "health_potions": 54,
+        "hearths": 37,
         "honorable_kills": 52,
-        "killing_blows": 3820,
+        "killing_blows": 4152,
         "mana_potions": 8,
-        "mobs": 6700,
-        "quests": 444
+        "mobs": 7179,
+        "quests": 504
       },
-      "xp": 69964
+      "xp": 126
     }
   },
   "group": {},
@@ -722,6 +724,7 @@
         "61989": "Novice Hunter",
         "62021": "Journeyman Engineer",
         "62031": "Novice Spelunker",
+        "62354": "Explore Riverglades",
         "627": "Explore Dun Morogh",
         "765": "Explore Badlands",
         "778": "Explore Duskwood",
