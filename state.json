@@ -601,7 +601,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796111530000,
+      "last_login": 1796165450000,
       "level": 44,
       "professions": {
         "Cooking": 88,
@@ -630,7 +630,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2075,
+          "raw": 2215,
           "tier": 3
         },
         "Brotherhood of the Horse": {
@@ -650,12 +650,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2015,
+          "raw": 2155,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2260,
+          "raw": 2540,
           "tier": 3
         },
         "Gnomeregan Exiles": {
@@ -675,12 +675,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3200,
+          "raw": 3340,
           "tier": 4
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2140,
+          "raw": 2280,
           "tier": 3
         },
         "Silverwing Sentinels": {
@@ -705,16 +705,16 @@
         "deaths": 55,
         "drinks": 220,
         "flights": 129,
-        "food": 104,
-        "health_potions": 54,
+        "food": 105,
+        "health_potions": 55,
         "hearths": 37,
         "honorable_kills": 52,
-        "killing_blows": 4152,
+        "killing_blows": 4174,
         "mana_potions": 8,
-        "mobs": 7179,
-        "quests": 504
+        "mobs": 7201,
+        "quests": 506
       },
-      "xp": 126
+      "xp": 15660
     }
   },
   "group": {},
