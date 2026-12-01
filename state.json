@@ -205,6 +205,7 @@
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
         "62028": "Journeyman Tailor",
+        "62354": "Explore Riverglades",
         "779": "Explore Loch Modan",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
@@ -241,7 +242,8 @@
       "dungeons": {},
       "earned_achievements": [
         "Explore Wetlands",
-        "Expert Blacksmith"
+        "Expert Blacksmith",
+        "Explore Riverglades"
       ],
       "gear": {
         "250524": {
@@ -297,14 +299,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796083123000,
-      "level": 41,
+      "last_login": 1796109016000,
+      "level": 43,
       "professions": {
         "Blacksmithing": 225,
         "Cooking": 150,
         "First Aid": 14,
         "Fishing": 1,
-        "Mining": 215
+        "Mining": 216
       },
       "race": "Dwarf",
       "raids": {},
@@ -392,20 +394,20 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 34,
-        "deaths": 35,
-        "drinks": 186,
-        "flights": 60,
-        "food": 50,
-        "health_potions": 66,
-        "hearths": 33,
+        "critters": 40,
+        "deaths": 36,
+        "drinks": 198,
+        "flights": 61,
+        "food": 55,
+        "health_potions": 75,
+        "hearths": 35,
         "honorable_kills": 50,
-        "killing_blows": 2471,
+        "killing_blows": 2604,
         "mana_potions": 16,
-        "mobs": 5392,
-        "quests": 472
+        "mobs": 5844,
+        "quests": 527
       },
-      "xp": 60893
+      "xp": 86065
     },
     "us:kolsch-conjurer": {
       "achievements": {
@@ -745,6 +747,7 @@
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
         "62028": "Journeyman Tailor",
+        "62354": "Explore Riverglades",
         "779": "Explore Loch Modan",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
