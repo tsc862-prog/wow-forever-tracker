@@ -268,6 +268,10 @@
           "name": "Giantstone Medallion",
           "quality": "RARE"
         },
+        "281665": {
+          "name": "Twilight Forgehammer",
+          "quality": "RARE"
+        },
         "284715": {
           "name": "First Mate Band",
           "quality": "RARE"
@@ -317,13 +321,13 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1740,
+          "raw": 2405,
           "tier": 3
         },
         "Brotherhood of the Horse": {
-          "name": "Neutral",
-          "raw": 1841,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5466,
+          "tier": 4
         },
         "Darkmoon Faire": {
           "name": "Neutral",
@@ -332,27 +336,27 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 8166,
+          "raw": 8253,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1300,
+          "raw": 1965,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1400,
+          "raw": 2065,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 12715,
+          "raw": 12802,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 17410,
+          "raw": 17572,
           "tier": 5
         },
         "Kirin Tor": {
@@ -362,12 +366,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1660,
+          "raw": 2990,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1300,
+          "raw": 1965,
           "tier": 3
         },
         "Silverwing Sentinels": {
@@ -377,7 +381,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 17767,
+          "raw": 18042,
           "tier": 5
         },
         "Wildhammer Clan": {
