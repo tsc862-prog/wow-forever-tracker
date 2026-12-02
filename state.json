@@ -601,7 +601,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796165450000,
+      "last_login": 1796178270000,
       "level": 44,
       "professions": {
         "Cooking": 88,
@@ -630,7 +630,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2215,
+          "raw": 2220,
           "tier": 3
         },
         "Brotherhood of the Horse": {
@@ -645,27 +645,27 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 7916,
+          "raw": 7922,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2155,
+          "raw": 2160,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2540,
+          "raw": 2545,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 12452,
+          "raw": 12458,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 17328,
+          "raw": 17335,
           "tier": 5
         },
         "Kirin Tor": {
@@ -675,12 +675,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3340,
+          "raw": 3350,
           "tier": 4
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2280,
+          "raw": 2285,
           "tier": 3
         },
         "Silverwing Sentinels": {
@@ -690,7 +690,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 14523,
+          "raw": 14548,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -701,20 +701,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 65,
+        "critters": 76,
         "deaths": 55,
-        "drinks": 220,
-        "flights": 129,
+        "drinks": 229,
+        "flights": 131,
         "food": 105,
         "health_potions": 55,
-        "hearths": 37,
+        "hearths": 38,
         "honorable_kills": 52,
-        "killing_blows": 4174,
-        "mana_potions": 8,
-        "mobs": 7201,
-        "quests": 506
+        "killing_blows": 4238,
+        "mana_potions": 9,
+        "mobs": 7426,
+        "quests": 508
       },
-      "xp": 15660
+      "xp": 28408
     }
   },
   "group": {},
