@@ -50,7 +50,9 @@
     {
       "name": "Gabe",
       "characters": [
-        { "name": "Mango", "surname": "Cartbrew" }
+        { "name": "Mango", "surname": "Cartbrew" },
+        { "name": "Tired", "surname": "Oftanks" },
+        { "name": "Tired", "surname": "Imp" }
       ]
     },
     {
