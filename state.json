@@ -266,6 +266,10 @@
           "name": "Repurposed Rack",
           "quality": "RARE"
         },
+        "279850": {
+          "name": "Curio-Adorned Necklace",
+          "quality": "RARE"
+        },
         "281321": {
           "name": "Giantstone Medallion",
           "quality": "RARE"
@@ -299,7 +303,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796170579000,
+      "last_login": 1796198926000,
       "level": 44,
       "professions": {
         "Blacksmithing": 225,
@@ -328,7 +332,7 @@
         },
         "Brotherhood of the Horse": {
           "name": "Friendly",
-          "raw": 5566,
+          "raw": 6366,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -363,7 +367,7 @@
         },
         "Kirin Tor": {
           "name": "Neutral",
-          "raw": 10,
+          "raw": 260,
           "tier": 3
         },
         "Powderfuse": {
@@ -396,18 +400,18 @@
       "stats": {
         "critters": 40,
         "deaths": 36,
-        "drinks": 199,
-        "flights": 64,
-        "food": 56,
+        "drinks": 227,
+        "flights": 65,
+        "food": 60,
         "health_potions": 76,
-        "hearths": 38,
+        "hearths": 40,
         "honorable_kills": 50,
-        "killing_blows": 2678,
-        "mana_potions": 16,
-        "mobs": 5918,
-        "quests": 540
+        "killing_blows": 2686,
+        "mana_potions": 19,
+        "mobs": 6148,
+        "quests": 547
       },
-      "xp": 29517
+      "xp": 106535
     },
     "us:kolsch-conjurer": {
       "achievements": {
