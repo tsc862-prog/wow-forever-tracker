@@ -588,6 +588,10 @@
           "name": "Garb of Florid Feathers",
           "quality": "RARE"
         },
+        "274996": {
+          "name": "Resistance Breaker Spaulder",
+          "quality": "RARE"
+        },
         "5199": {
           "name": "Smelting Pants",
           "quality": "RARE"
@@ -605,7 +609,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796187954000,
+      "last_login": 1796199658000,
       "level": 44,
       "professions": {
         "Cooking": 88,
@@ -639,7 +643,7 @@
         },
         "Brotherhood of the Horse": {
           "name": "Friendly",
-          "raw": 5566,
+          "raw": 6066,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -705,20 +709,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 76,
-        "deaths": 55,
-        "drinks": 229,
-        "flights": 133,
+        "critters": 77,
+        "deaths": 58,
+        "drinks": 238,
+        "flights": 134,
         "food": 105,
-        "health_potions": 55,
-        "hearths": 38,
+        "health_potions": 56,
+        "hearths": 39,
         "honorable_kills": 52,
-        "killing_blows": 4250,
+        "killing_blows": 4307,
         "mana_potions": 9,
-        "mobs": 7438,
-        "quests": 510
+        "mobs": 7664,
+        "quests": 517
       },
-      "xp": 36491
+      "xp": 93667
     },
     "us:tired-oftanks": {
       "achievements": {
