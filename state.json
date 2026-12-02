@@ -201,6 +201,7 @@
     "us:hefe-weizenson": {
       "achievements": {
         "61997": "Novice Paladin",
+        "61998": "Experienced Paladin",
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
@@ -243,7 +244,8 @@
       "earned_achievements": [
         "Explore Wetlands",
         "Expert Blacksmith",
-        "Explore Riverglades"
+        "Explore Riverglades",
+        "Experienced Paladin"
       ],
       "gear": {
         "250524": {
@@ -303,14 +305,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796228867000,
-      "level": 44,
+      "last_login": 1796239614000,
+      "level": 45,
       "professions": {
         "Blacksmithing": 225,
         "Cooking": 150,
         "First Aid": 14,
         "Fishing": 1,
-        "Mining": 223
+        "Mining": 226
       },
       "race": "Dwarf",
       "raids": {},
@@ -327,7 +329,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2615,
+          "raw": 2808,
           "tier": 3
         },
         "Brotherhood of the Horse": {
@@ -347,12 +349,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2137,
+          "raw": 2324,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2312,
+          "raw": 2499,
           "tier": 3
         },
         "Gnomeregan Exiles": {
@@ -372,12 +374,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3222,
+          "raw": 3589,
           "tier": 4
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2137,
+          "raw": 2324,
           "tier": 3
         },
         "Silverwing Sentinels": {
@@ -396,22 +398,22 @@
           "tier": 3
         }
       },
-      "spec": "Holy",
+      "spec": "Protection",
       "stats": {
         "critters": 40,
         "deaths": 36,
         "drinks": 227,
-        "flights": 68,
+        "flights": 70,
         "food": 60,
         "health_potions": 76,
-        "hearths": 41,
+        "hearths": 42,
         "honorable_kills": 50,
-        "killing_blows": 2686,
+        "killing_blows": 2739,
         "mana_potions": 19,
-        "mobs": 6148,
-        "quests": 548
+        "mobs": 6201,
+        "quests": 560
       },
-      "xp": 109835
+      "xp": 37521
     },
     "us:kolsch-conjurer": {
       "achievements": {
@@ -828,6 +830,7 @@
     "tim": {
       "achievements": {
         "61997": "Novice Paladin",
+        "61998": "Experienced Paladin",
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
