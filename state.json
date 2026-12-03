@@ -213,6 +213,11 @@
         "855": "Explore Moonglade"
       },
       "boss_kills": {
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -248,6 +253,10 @@
         "Experienced Paladin"
       ],
       "gear": {
+        "11086": {
+          "name": "Jang'thraze the Protector",
+          "quality": "RARE"
+        },
         "250524": {
           "name": "Guard's Silvered Chain Leggings",
           "quality": "RARE"
@@ -266,6 +275,10 @@
         },
         "273811": {
           "name": "Repurposed Rack",
+          "quality": "RARE"
+        },
+        "274641": {
+          "name": "Theka's Last Breath",
           "quality": "RARE"
         },
         "279850": {
@@ -305,14 +318,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796239614000,
-      "level": 45,
+      "last_login": 1796283588000,
+      "level": 46,
       "professions": {
         "Blacksmithing": 225,
         "Cooking": 150,
         "First Aid": 14,
         "Fishing": 1,
-        "Mining": 226
+        "Mining": 227
       },
       "race": "Dwarf",
       "raids": {},
@@ -328,9 +341,9 @@
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2808,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 4133,
+          "tier": 4
         },
         "Brotherhood of the Horse": {
           "name": "Friendly",
@@ -348,14 +361,14 @@
           "tier": 4
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2324,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3649,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2499,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5099,
+          "tier": 4
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
@@ -374,13 +387,13 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3589,
+          "raw": 4964,
           "tier": 4
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2324,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3649,
+          "tier": 4
         },
         "Silverwing Sentinels": {
           "name": "Neutral",
@@ -401,19 +414,19 @@
       "spec": "Protection",
       "stats": {
         "critters": 40,
-        "deaths": 36,
-        "drinks": 227,
+        "deaths": 37,
+        "drinks": 243,
         "flights": 70,
-        "food": 60,
-        "health_potions": 76,
-        "hearths": 42,
+        "food": 65,
+        "health_potions": 79,
+        "hearths": 44,
         "honorable_kills": 50,
-        "killing_blows": 2739,
-        "mana_potions": 19,
-        "mobs": 6201,
-        "quests": 560
+        "killing_blows": 2942,
+        "mana_potions": 21,
+        "mobs": 6915,
+        "quests": 578
       },
-      "xp": 37521
+      "xp": 98633
     },
     "us:kolsch-conjurer": {
       "achievements": {
