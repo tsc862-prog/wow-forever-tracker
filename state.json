@@ -3,9 +3,12 @@
     "us:belgara-bluemoon": {
       "achievements": {
         "61997": "Novice Paladin",
+        "61998": "Experienced Paladin",
         "62015": "Journeyman Blacksmith",
+        "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
         "62028": "Journeyman Tailor",
+        "62354": "Explore Riverglades",
         "779": "Explore Loch Modan",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
@@ -53,7 +56,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795448852000,
+      "last_login": 1796328974000,
       "level": 21,
       "professions": {
         "Cooking": 13,
