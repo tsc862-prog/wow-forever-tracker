@@ -493,7 +493,9 @@
     "us:mango-cartbrew": {
       "achievements": {
         "61989": "Novice Hunter",
+        "61992": "Experienced Hunter",
         "62021": "Journeyman Engineer",
+        "62022": "Expert Engineer",
         "62031": "Novice Spelunker",
         "62354": "Explore Riverglades",
         "627": "Explore Dun Morogh",
@@ -514,6 +516,11 @@
           "boss": "Scarlet Commander Mograine",
           "count": 1,
           "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
         },
         "15027": {
           "boss": "Bazzalan",
@@ -580,7 +587,9 @@
         "Explore Badlands",
         "Explore Dun Morogh",
         "Novice Spelunker",
-        "Explore Riverglades"
+        "Explore Riverglades",
+        "Experienced Hunter",
+        "Expert Engineer"
       ],
       "gear": {
         "12988": {
@@ -603,8 +612,16 @@
           "name": "Garb of Florid Feathers",
           "quality": "RARE"
         },
+        "274644": {
+          "name": "Undying Headdress",
+          "quality": "RARE"
+        },
         "274996": {
           "name": "Resistance Breaker Spaulder",
+          "quality": "RARE"
+        },
+        "4091": {
+          "name": "Widowmaker",
           "quality": "RARE"
         },
         "5199": {
@@ -613,6 +630,10 @@
         },
         "9453": {
           "name": "Toxic Revenger",
+          "quality": "RARE"
+        },
+        "9533": {
+          "name": "Masons Fraternity Ring",
           "quality": "RARE"
         },
         "9538": {
@@ -624,14 +645,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796199658000,
-      "level": 44,
+      "last_login": 1796286262000,
+      "level": 46,
       "professions": {
         "Cooking": 88,
-        "Engineering": 207,
+        "Engineering": 235,
         "First Aid": 175,
         "Fishing": 20,
-        "Mining": 251
+        "Mining": 260
       },
       "race": "Dwarf",
       "raids": {},
@@ -652,13 +673,13 @@
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2270,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3380,
+          "tier": 4
         },
         "Brotherhood of the Horse": {
           "name": "Friendly",
-          "raw": 6066,
+          "raw": 6366,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -672,14 +693,14 @@
           "tier": 4
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2210,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3320,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2645,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 4865,
+          "tier": 4
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
@@ -693,18 +714,18 @@
         },
         "Kirin Tor": {
           "name": "Neutral",
-          "raw": 378,
+          "raw": 628,
           "tier": 3
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3400,
+          "raw": 4510,
           "tier": 4
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2335,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3445,
+          "tier": 4
         },
         "Silverwing Sentinels": {
           "name": "Neutral",
@@ -725,19 +746,19 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 77,
-        "deaths": 58,
-        "drinks": 238,
-        "flights": 134,
-        "food": 105,
-        "health_potions": 56,
-        "hearths": 39,
+        "deaths": 61,
+        "drinks": 290,
+        "flights": 138,
+        "food": 113,
+        "health_potions": 62,
+        "hearths": 43,
         "honorable_kills": 52,
-        "killing_blows": 4307,
-        "mana_potions": 9,
-        "mobs": 7664,
-        "quests": 517
+        "killing_blows": 4604,
+        "mana_potions": 10,
+        "mobs": 8600,
+        "quests": 534
       },
-      "xp": 93667
+      "xp": 77309
     },
     "us:tired-oftanks": {
       "achievements": {
@@ -816,7 +837,9 @@
     "gabe": {
       "achievements": {
         "61989": "Novice Hunter",
+        "61992": "Experienced Hunter",
         "62021": "Journeyman Engineer",
+        "62022": "Expert Engineer",
         "62031": "Novice Spelunker",
         "62354": "Explore Riverglades",
         "627": "Explore Dun Morogh",
