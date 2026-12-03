@@ -318,7 +318,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796283588000,
+      "last_login": 1796314145000,
       "level": 46,
       "professions": {
         "Blacksmithing": 225,
@@ -421,12 +421,12 @@
         "health_potions": 79,
         "hearths": 44,
         "honorable_kills": 50,
-        "killing_blows": 2942,
+        "killing_blows": 2943,
         "mana_potions": 21,
-        "mobs": 6915,
+        "mobs": 6916,
         "quests": 578
       },
-      "xp": 98633
+      "xp": 100372
     },
     "us:kolsch-conjurer": {
       "achievements": {
