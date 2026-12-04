@@ -321,7 +321,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796335000000,
+      "last_login": 1796344213000,
       "level": 47,
       "professions": {
         "Blacksmithing": 225,
@@ -352,11 +352,6 @@
           "name": "Friendly",
           "raw": 6366,
           "tier": 4
-        },
-        "Cenarion Circle": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Darkmoon Faire": {
           "name": "Neutral",
