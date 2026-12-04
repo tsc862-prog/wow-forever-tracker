@@ -56,11 +56,11 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796409191000,
-      "level": 21,
+      "last_login": 1796414296000,
+      "level": 22,
       "professions": {
         "Cooking": 13,
-        "Fishing": 1,
+        "Fishing": 3,
         "Leatherworking": 111,
         "Skinning": 140
       },
@@ -79,7 +79,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3085,
+          "raw": 3685,
           "tier": 4
         },
         "Everlook": {
@@ -94,7 +94,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 3280,
+          "raw": 3430,
           "tier": 4
         },
         "High Order": {
@@ -104,7 +104,7 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 3492,
+          "raw": 3642,
           "tier": 4
         },
         "Kirin Tor": {
@@ -129,25 +129,25 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 3912,
+          "raw": 4062,
           "tier": 4
         }
       },
-      "spec": "Restoration",
+      "spec": "Feral Combat",
       "stats": {
         "critters": 28,
         "deaths": 4,
         "drinks": 53,
-        "flights": 2,
+        "flights": 3,
         "food": 2,
-        "health_potions": 7,
+        "health_potions": 10,
         "hearths": 10,
-        "killing_blows": 587,
+        "killing_blows": 632,
         "mana_potions": 4,
-        "mobs": 1130,
-        "quests": 163
+        "mobs": 1174,
+        "quests": 169
       },
-      "xp": 23120
+      "xp": 20313
     },
     "us:daxii-highwind": {
       "achievements": {},
