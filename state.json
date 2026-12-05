@@ -2,6 +2,7 @@
   "characters": {
     "us:belgara-bluemoon": {
       "achievements": {
+        "61502": "Novice Druid",
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
         "62015": "Journeyman Blacksmith",
@@ -40,7 +41,8 @@
       "class": "Druid",
       "dungeons": {},
       "earned_achievements": [
-        "Journeyman Leatherworker"
+        "Journeyman Leatherworker",
+        "Novice Druid"
       ],
       "gear": {
         "252424": {
@@ -68,13 +70,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796432924000,
-      "level": 24,
+      "last_login": 1796492502000,
+      "level": 25,
       "professions": {
-        "Cooking": 13,
+        "Cooking": 50,
         "Fishing": 4,
         "Leatherworking": 150,
-        "Skinning": 155
+        "Skinning": 161
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -96,7 +98,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3937,
+          "raw": 4150,
           "tier": 4
         },
         "Everlook": {
@@ -111,7 +113,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 3507,
+          "raw": 3720,
           "tier": 4
         },
         "High Order": {
@@ -121,7 +123,7 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 3720,
+          "raw": 3932,
           "tier": 4
         },
         "Kirin Tor": {
@@ -146,7 +148,7 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 4297,
+          "raw": 5172,
           "tier": 4
         }
       },
@@ -155,16 +157,16 @@
         "critters": 28,
         "deaths": 6,
         "drinks": 54,
-        "flights": 9,
+        "flights": 11,
         "food": 2,
         "health_potions": 13,
-        "hearths": 11,
-        "killing_blows": 766,
+        "hearths": 12,
+        "killing_blows": 803,
         "mana_potions": 4,
-        "mobs": 1337,
-        "quests": 180
+        "mobs": 1374,
+        "quests": 201
       },
-      "xp": 7021
+      "xp": 5475
     },
     "us:daxii-highwind": {
       "achievements": {},
@@ -892,6 +894,7 @@
     },
     "tim": {
       "achievements": {
+        "61502": "Novice Druid",
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
         "62015": "Journeyman Blacksmith",
