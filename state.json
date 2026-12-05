@@ -7,6 +7,7 @@
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62354": "Explore Riverglades",
         "779": "Explore Loch Modan",
@@ -38,13 +39,24 @@
       },
       "class": "Druid",
       "dungeons": {},
+      "earned_achievements": [
+        "Journeyman Leatherworker"
+      ],
       "gear": {
         "252424": {
           "name": "Black Whelp Slippers",
           "quality": "RARE"
         },
+        "252504": {
+          "name": "Brawler's Leather Hood",
+          "quality": "RARE"
+        },
         "279895": {
           "name": "Ironforge Greathammer",
+          "quality": "RARE"
+        },
+        "4253": {
+          "name": "Toughened Leather Gloves",
           "quality": "RARE"
         },
         "5404": {
@@ -56,17 +68,22 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796428587000,
+      "last_login": 1796432924000,
       "level": 24,
       "professions": {
         "Cooking": 13,
         "Fishing": 4,
-        "Leatherworking": 111,
+        "Leatherworking": 150,
         "Skinning": 155
       },
       "race": "High Order Skyborne",
       "raids": {},
       "reputations": {
+        "Azeroth Commerce Authority": {
+          "name": "Neutral",
+          "raw": 2000,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Neutral",
           "raw": 550,
@@ -131,11 +148,6 @@
           "name": "Friendly",
           "raw": 4297,
           "tier": 4
-        },
-        "Wildhammer Clan": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Feral Combat",
@@ -143,16 +155,16 @@
         "critters": 28,
         "deaths": 6,
         "drinks": 54,
-        "flights": 8,
+        "flights": 9,
         "food": 2,
         "health_potions": 13,
         "hearths": 11,
         "killing_blows": 766,
         "mana_potions": 4,
         "mobs": 1337,
-        "quests": 179
+        "quests": 180
       },
-      "xp": 6261
+      "xp": 7021
     },
     "us:daxii-highwind": {
       "achievements": {},
@@ -885,6 +897,7 @@
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62354": "Explore Riverglades",
         "779": "Explore Loch Modan",
