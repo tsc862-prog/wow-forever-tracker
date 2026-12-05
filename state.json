@@ -56,13 +56,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796414296000,
-      "level": 22,
+      "last_login": 1796428587000,
+      "level": 24,
       "professions": {
         "Cooking": 13,
-        "Fishing": 3,
+        "Fishing": 4,
         "Leatherworking": 111,
-        "Skinning": 140
+        "Skinning": 155
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -79,7 +79,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3685,
+          "raw": 3937,
           "tier": 4
         },
         "Everlook": {
@@ -94,7 +94,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 3430,
+          "raw": 3507,
           "tier": 4
         },
         "High Order": {
@@ -104,7 +104,7 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 3642,
+          "raw": 3720,
           "tier": 4
         },
         "Kirin Tor": {
@@ -129,25 +129,30 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 4062,
+          "raw": 4297,
           "tier": 4
+        },
+        "Wildhammer Clan": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Feral Combat",
       "stats": {
         "critters": 28,
-        "deaths": 4,
-        "drinks": 53,
-        "flights": 3,
+        "deaths": 6,
+        "drinks": 54,
+        "flights": 8,
         "food": 2,
-        "health_potions": 10,
-        "hearths": 10,
-        "killing_blows": 632,
+        "health_potions": 13,
+        "hearths": 11,
+        "killing_blows": 766,
         "mana_potions": 4,
-        "mobs": 1174,
-        "quests": 169
+        "mobs": 1337,
+        "quests": 179
       },
-      "xp": 20313
+      "xp": 6261
     },
     "us:daxii-highwind": {
       "achievements": {},
@@ -321,7 +326,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796406650000,
+      "last_login": 1796428788000,
       "level": 47,
       "professions": {
         "Blacksmithing": 225,
