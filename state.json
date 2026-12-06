@@ -476,7 +476,18 @@
         "841": "Explore Wetlands",
         "855": "Explore Moonglade"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        },
+        "63573": {
+          "boss": "Durgen Dirgehammer",
+          "count": 1,
+          "instance": "Hall of Thanes"
+        }
+      },
       "class": "Mage",
       "dungeons": {},
       "earned_achievements": [
@@ -487,10 +498,14 @@
         "253897": {
           "name": "Pearly Boots",
           "quality": "RARE"
+        },
+        "279896": {
+          "name": "Deepblaze",
+          "quality": "RARE"
         }
       },
-      "last_login": 1796501949000,
-      "level": 13,
+      "last_login": 1796574999000,
+      "level": 15,
       "professions": {
         "Cooking": 12,
         "Enchanting": 150,
@@ -506,37 +521,44 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3143,
+          "raw": 3243,
           "tier": 4
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 3693,
+          "raw": 3993,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 3918,
+          "raw": 4618,
           "tier": 4
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 7625,
+          "raw": 7725,
           "tier": 4
         }
       },
       "spec": "Arcane",
       "stats": {
+        "critters": 5,
         "deaths": 6,
-        "drinks": 39,
-        "flights": 1,
-        "food": 14,
-        "health_potions": 1,
-        "killing_blows": 294,
-        "mobs": 307,
-        "quests": 80
+        "drinks": 68,
+        "flights": 2,
+        "food": 15,
+        "health_potions": 3,
+        "hearths": 1,
+        "killing_blows": 382,
+        "mobs": 457,
+        "quests": 89
       },
-      "xp": 5173
+      "xp": 7011
     },
     "us:mango-cartbrew": {
       "achievements": {
