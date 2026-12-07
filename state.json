@@ -956,49 +956,50 @@
   "weekly": {
     "baseline": {
       "us:belgara-bluemoon": {
-        "achievements": 0,
+        "achievements": 2,
         "clears": {
           "Hall of Thanes": 1,
           "Ruins of Lordaeron": 1,
           "Wailing Caverns": 1
         },
         "epics": [],
-        "level": 21,
+        "level": 25,
         "professions": {
-          "Cooking": 13,
-          "Fishing": 1,
-          "Leatherworking": 107,
-          "Skinning": 140
+          "Cooking": 50,
+          "Fishing": 4,
+          "Leatherworking": 150,
+          "Skinning": 161
         },
         "rep": {
+          "Azeroth Commerce Authority": 2000,
           "Booty Bay": 550,
           "Cenarion Circle": 2460,
-          "Darnassus": 3085,
+          "Darnassus": 4150,
           "Everlook": 550,
           "Gadgetzan": 650,
-          "Gnomeregan Exiles": 3280,
+          "Gnomeregan Exiles": 3720,
           "High Order": 5985,
-          "Ironforge": 3492,
+          "Ironforge": 3932,
           "Kirin Tor": 3200,
           "Nightclaw Druids": 5300,
           "Powderfuse": 550,
           "Ratchet": 600,
-          "Stormwind": 3912
+          "Stormwind": 5172
         },
         "stats": {
           "critters": 28,
-          "deaths": 4,
-          "drinks": 53,
-          "flights": 2,
+          "deaths": 6,
+          "drinks": 54,
+          "flights": 11,
           "food": 2,
-          "health_potions": 7,
-          "hearths": 10,
-          "killing_blows": 587,
+          "health_potions": 13,
+          "hearths": 12,
+          "killing_blows": 803,
           "mana_potions": 4,
-          "mobs": 1130,
-          "quests": 163
+          "mobs": 1374,
+          "quests": 201
         },
-        "xp": 23120
+        "xp": 5475
       },
       "us:daxii-highwind": {
         "achievements": 0,
@@ -1031,85 +1032,95 @@
         "xp": 4277
       },
       "us:hefe-weizenson": {
-        "achievements": 2,
+        "achievements": 4,
         "clears": {
           "Gnomeregan": 1,
           "Hall of Thanes": 1,
           "The Deadmines": 2,
-          "The Stockade": 1
+          "The Stockade": 1,
+          "Zul'Farrak": 1
         },
         "epics": [],
-        "level": 41,
+        "level": 47,
         "professions": {
           "Blacksmithing": 225,
           "Cooking": 150,
           "First Aid": 14,
-          "Fishing": 1,
-          "Mining": 210
+          "Fishing": 7,
+          "Mining": 232
         },
         "rep": {
           "Azeroth Commerce Authority": 2000,
-          "Bloodsail Buccaneers": -10600,
-          "Booty Bay": 1740,
-          "Brotherhood of the Horse": 1841,
+          "Bloodsail Buccaneers": -12225,
+          "Booty Bay": 4628,
+          "Brotherhood of the Horse": 6366,
           "Darkmoon Faire": 50,
-          "Darnassus": 8135,
-          "Everlook": 1300,
-          "Gadgetzan": 1400,
-          "Gnomeregan Exiles": 12683,
-          "Ironforge": 17285,
-          "Kirin Tor": 10,
-          "Powderfuse": 1660,
-          "Ratchet": 1300,
+          "Darnassus": 8507,
+          "Everlook": 4019,
+          "Gadgetzan": 5664,
+          "Gelkis Clan Centaur": 2004,
+          "Gnomeregan Exiles": 13048,
+          "Ironforge": 17968,
+          "Kirin Tor": 260,
+          "Magram Clan Centaur": 1900,
+          "Powderfuse": 5384,
+          "Ratchet": 4019,
           "Silverwing Sentinels": 255,
-          "Stormwind": 17736,
-          "Wildhammer Clan": 1535
+          "Stormwind": 18420,
+          "Wildhammer Clan": 2030
         },
         "stats": {
-          "critters": 34,
-          "deaths": 35,
-          "drinks": 184,
-          "flights": 57,
-          "food": 48,
-          "health_potions": 64,
-          "hearths": 32,
+          "critters": 40,
+          "deaths": 37,
+          "drinks": 243,
+          "flights": 77,
+          "food": 66,
+          "health_potions": 79,
+          "hearths": 47,
           "honorable_kills": 50,
-          "killing_blows": 2383,
-          "mana_potions": 16,
-          "mobs": 5304,
-          "quests": 469
+          "killing_blows": 3063,
+          "mana_potions": 21,
+          "mobs": 7027,
+          "quests": 594
         },
-        "xp": 21607
+        "xp": 43188
       },
       "us:kolsch-conjurer": {
         "achievements": 2,
-        "clears": {},
+        "clears": {
+          "Hall of Thanes": 1
+        },
         "epics": [],
-        "level": 10,
+        "level": 15,
         "professions": {
-          "Cooking": 1,
+          "Cooking": 12,
           "Enchanting": 150,
           "Tailoring": 150
         },
         "rep": {
-          "Darnassus": 3112,
-          "Gnomeregan Exiles": 3112,
-          "Ironforge": 3112,
-          "Stormwind": 6900
+          "Azeroth Commerce Authority": 2000,
+          "Darnassus": 3243,
+          "Gadgetzan": 600,
+          "Gnomeregan Exiles": 3993,
+          "Ironforge": 4618,
+          "Stormwind": 7725
         },
         "stats": {
+          "critters": 5,
           "deaths": 6,
-          "drinks": 37,
-          "food": 14,
-          "health_potions": 1,
-          "killing_blows": 195,
-          "mobs": 201,
-          "quests": 55
+          "drinks": 68,
+          "flights": 2,
+          "food": 15,
+          "health_potions": 3,
+          "hearths": 1,
+          "killing_blows": 382,
+          "mobs": 457,
+          "quests": 89
         },
-        "xp": 4325
+        "xp": 7011
       },
       "us:mango-cartbrew": {
-        "achievements": 6,
+        "achievements": 9,
         "clears": {
           "Blackfathom Deeps": 1,
           "Gnomeregan": 1,
@@ -1119,50 +1130,52 @@
           "Shadowfang Keep": 1,
           "The Deadmines": 1,
           "The Stockade": 1,
-          "Wailing Caverns": 1
+          "Wailing Caverns": 1,
+          "Zul'Farrak": 1
         },
         "epics": [],
-        "level": 41,
+        "level": 46,
         "professions": {
           "Cooking": 88,
-          "Engineering": 207,
+          "Engineering": 235,
           "First Aid": 175,
           "Fishing": 20,
-          "Mining": 249
+          "Mining": 260
         },
         "rep": {
           "Argent Dawn": 550,
           "Azeroth Commerce Authority": 2325,
           "Bloodsail Buccaneers": -7025,
-          "Booty Bay": 1250,
-          "Brotherhood of the Horse": 1861,
+          "Booty Bay": 3380,
+          "Brotherhood of the Horse": 6366,
           "Darkmoon Faire": 550,
-          "Darnassus": 7853,
-          "Everlook": 1190,
-          "Gadgetzan": 1435,
-          "Gnomeregan Exiles": 12390,
-          "Ironforge": 17266,
-          "Powderfuse": 1550,
-          "Ratchet": 1315,
+          "Darnassus": 7922,
+          "Everlook": 3320,
+          "Gadgetzan": 4865,
+          "Gnomeregan Exiles": 12458,
+          "Ironforge": 17335,
+          "Kirin Tor": 628,
+          "Powderfuse": 4510,
+          "Ratchet": 3445,
           "Silverwing Sentinels": 255,
-          "Stormwind": 14273,
+          "Stormwind": 14548,
           "Wildhammer Clan": 1535
         },
         "stats": {
-          "critters": 59,
-          "deaths": 53,
-          "drinks": 207,
-          "flights": 125,
-          "food": 101,
-          "health_potions": 48,
-          "hearths": 34,
+          "critters": 77,
+          "deaths": 61,
+          "drinks": 290,
+          "flights": 138,
+          "food": 113,
+          "health_potions": 62,
+          "hearths": 43,
           "honorable_kills": 52,
-          "killing_blows": 3726,
-          "mana_potions": 8,
-          "mobs": 6410,
-          "quests": 442
+          "killing_blows": 4604,
+          "mana_potions": 10,
+          "mobs": 8600,
+          "quests": 534
         },
-        "xp": 58954
+        "xp": 77309
       },
       "us:tired-oftanks": {
         "achievements": 0,
@@ -1176,7 +1189,6 @@
           "Tailoring": 58
         },
         "rep": {
-          "Azeroth Commerce Authority": 0,
           "Darnassus": 3418,
           "Gnomeregan Exiles": 3468,
           "Ironforge": 3418,
@@ -1190,23 +1202,23 @@
           "food": 12,
           "health_potions": 6,
           "hearths": 6,
-          "killing_blows": 495,
+          "killing_blows": 496,
           "mana_potions": 3,
-          "mobs": 577,
+          "mobs": 610,
           "quests": 102
         },
-        "xp": 11072
+        "xp": 12997
       }
     },
     "last_awards": [
-      "hearths",
-      "potions",
-      "killing_blows",
-      "achievements",
-      "clears",
-      "critters"
+      "crafter",
+      "flights",
+      "rep",
+      "snacks",
+      "critters",
+      "hearths"
     ],
-    "last_recap": "2026-11-30T03:00:24.707661+00:00",
-    "recaps_posted": 4
+    "last_recap": "2026-12-07T03:00:22.799812+00:00",
+    "recaps_posted": 5
   }
 }
