@@ -222,11 +222,13 @@
     },
     "us:hefe-weizenson": {
       "achievements": {
+        "61502": "Novice Druid",
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62354": "Explore Riverglades",
         "779": "Explore Loch Modan",
@@ -239,11 +241,6 @@
           "boss": "Chief Ukorz Sandscalp",
           "count": 1,
           "instance": "Zul'Farrak"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15029": {
           "boss": "Bazil Thredd",
@@ -340,7 +337,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796428788000,
+      "last_login": 1797094766000,
       "level": 47,
       "professions": {
         "Blacksmithing": 225,
@@ -477,11 +474,6 @@
         "855": "Explore Moonglade"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "63573": {
           "boss": "Durgen Dirgehammer",
           "count": 1,
@@ -504,7 +496,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796574999000,
+      "last_login": 1797094702000,
       "level": 15,
       "professions": {
         "Cooking": 12,
