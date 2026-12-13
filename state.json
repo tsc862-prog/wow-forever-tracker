@@ -496,8 +496,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797096943000,
-      "level": 16,
+      "last_login": 1797185319000,
+      "level": 17,
       "professions": {
         "Cooking": 12,
         "Enchanting": 150,
@@ -513,7 +513,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3318,
+          "raw": 3431,
           "tier": 4
         },
         "Gadgetzan": {
@@ -523,34 +523,34 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 4068,
+          "raw": 4181,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 4918,
+          "raw": 5368,
           "tier": 4
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 7800,
+          "raw": 7912,
           "tier": 4
         }
       },
       "spec": "Arcane",
       "stats": {
         "critters": 5,
-        "deaths": 6,
-        "drinks": 70,
+        "deaths": 8,
+        "drinks": 89,
         "flights": 4,
-        "food": 15,
-        "health_potions": 3,
-        "hearths": 2,
-        "killing_blows": 413,
-        "mobs": 498,
-        "quests": 92
+        "food": 32,
+        "health_potions": 8,
+        "hearths": 4,
+        "killing_blows": 499,
+        "mobs": 592,
+        "quests": 99
       },
-      "xp": 92
+      "xp": 4501
     },
     "us:mango-cartbrew": {
       "achievements": {
