@@ -561,6 +561,7 @@
         "62031": "Novice Spelunker",
         "62354": "Explore Riverglades",
         "627": "Explore Dun Morogh",
+        "761": "Explore Arathi Highlands",
         "765": "Explore Badlands",
         "778": "Explore Duskwood",
         "779": "Explore Loch Modan",
@@ -583,11 +584,6 @@
           "boss": "Chief Ukorz Sandscalp",
           "count": 1,
           "instance": "Zul'Farrak"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -651,7 +647,8 @@
         "Novice Spelunker",
         "Explore Riverglades",
         "Experienced Hunter",
-        "Expert Engineer"
+        "Expert Engineer",
+        "Explore Arathi Highlands"
       ],
       "gear": {
         "12988": {
@@ -707,14 +704,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796286262000,
-      "level": 46,
+      "last_login": 1797271635000,
+      "level": 47,
       "professions": {
         "Cooking": 88,
         "Engineering": 235,
         "First Aid": 175,
         "Fishing": 20,
-        "Mining": 260
+        "Mining": 262
       },
       "race": "Dwarf",
       "raids": {},
@@ -801,7 +798,7 @@
         },
         "Wildhammer Clan": {
           "name": "Neutral",
-          "raw": 1535,
+          "raw": 2245,
           "tier": 3
         }
       },
@@ -809,18 +806,18 @@
       "stats": {
         "critters": 77,
         "deaths": 61,
-        "drinks": 290,
-        "flights": 138,
-        "food": 113,
-        "health_potions": 62,
-        "hearths": 43,
+        "drinks": 295,
+        "flights": 142,
+        "food": 119,
+        "health_potions": 63,
+        "hearths": 44,
         "honorable_kills": 52,
-        "killing_blows": 4604,
-        "mana_potions": 10,
-        "mobs": 8600,
-        "quests": 534
+        "killing_blows": 4664,
+        "mana_potions": 12,
+        "mobs": 8657,
+        "quests": 541
       },
-      "xp": 77309
+      "xp": 7881
     },
     "us:tired-oftanks": {
       "achievements": {
@@ -905,6 +902,7 @@
         "62031": "Novice Spelunker",
         "62354": "Explore Riverglades",
         "627": "Explore Dun Morogh",
+        "761": "Explore Arathi Highlands",
         "765": "Explore Badlands",
         "778": "Explore Duskwood",
         "779": "Explore Loch Modan",
