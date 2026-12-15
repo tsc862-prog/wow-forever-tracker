@@ -587,7 +587,7 @@
         },
         "1094": {
           "boss": "Chief Ukorz Sandscalp",
-          "count": 1,
+          "count": 2,
           "instance": "Zul'Farrak"
         },
         "15028": {
@@ -660,6 +660,10 @@
           "name": "Starsight Tunic",
           "quality": "RARE"
         },
+        "13059": {
+          "name": "Stoneraven",
+          "quality": "RARE"
+        },
         "1936": {
           "name": "Goblin Screwdriver",
           "quality": "RARE"
@@ -678,6 +682,10 @@
         },
         "274644": {
           "name": "Undying Headdress",
+          "quality": "RARE"
+        },
+        "274653": {
+          "name": "Deep Ritual Girdle",
           "quality": "RARE"
         },
         "274996": {
@@ -709,14 +717,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797271635000,
-      "level": 47,
+      "last_login": 1797316083000,
+      "level": 48,
       "professions": {
-        "Cooking": 88,
+        "Cooking": 142,
         "Engineering": 235,
         "First Aid": 175,
-        "Fishing": 20,
-        "Mining": 262
+        "Fishing": 137,
+        "Mining": 283
       },
       "race": "Dwarf",
       "raids": {},
@@ -738,7 +746,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3380,
+          "raw": 3442,
           "tier": 4
         },
         "Brotherhood of the Horse": {
@@ -753,27 +761,27 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 7922,
+          "raw": 7985,
           "tier": 4
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3320,
+          "raw": 3382,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4865,
+          "raw": 4990,
           "tier": 4
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 12458,
+          "raw": 12521,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 17335,
+          "raw": 17585,
           "tier": 5
         },
         "Kirin Tor": {
@@ -783,12 +791,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4510,
+          "raw": 4572,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3445,
+          "raw": 3507,
           "tier": 4
         },
         "Silverwing Sentinels": {
@@ -798,31 +806,36 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 14548,
+          "raw": 14611,
           "tier": 5
+        },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 700,
+          "tier": 3
         },
         "Wildhammer Clan": {
           "name": "Neutral",
-          "raw": 2245,
+          "raw": 2435,
           "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 77,
-        "deaths": 61,
-        "drinks": 295,
-        "flights": 142,
-        "food": 119,
-        "health_potions": 63,
-        "hearths": 44,
+        "critters": 80,
+        "deaths": 63,
+        "drinks": 322,
+        "flights": 159,
+        "food": 127,
+        "health_potions": 65,
+        "hearths": 46,
         "honorable_kills": 52,
-        "killing_blows": 4664,
-        "mana_potions": 12,
-        "mobs": 8657,
-        "quests": 541
+        "killing_blows": 4861,
+        "mana_potions": 15,
+        "mobs": 9360,
+        "quests": 564
       },
-      "xp": 7881
+      "xp": 59208
     },
     "us:tired-oftanks": {
       "achievements": {
