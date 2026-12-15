@@ -717,13 +717,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797316083000,
+      "last_login": 1797323620000,
       "level": 48,
       "professions": {
-        "Cooking": 142,
+        "Cooking": 243,
         "Engineering": 235,
         "First Aid": 175,
-        "Fishing": 137,
+        "Fishing": 176,
         "Mining": 283
       },
       "race": "Dwarf",
@@ -825,17 +825,17 @@
         "critters": 80,
         "deaths": 63,
         "drinks": 322,
-        "flights": 159,
-        "food": 127,
+        "flights": 165,
+        "food": 129,
         "health_potions": 65,
-        "hearths": 46,
+        "hearths": 47,
         "honorable_kills": 52,
         "killing_blows": 4861,
         "mana_potions": 15,
         "mobs": 9360,
-        "quests": 564
+        "quests": 566
       },
-      "xp": 59208
+      "xp": 67008
     },
     "us:tired-oftanks": {
       "achievements": {
