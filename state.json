@@ -854,22 +854,32 @@
         "841": "Explore Wetlands",
         "846": "Explore Thousand Needles"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "63573": {
+          "boss": "Durgen Dirgehammer",
+          "count": 1,
+          "instance": "Hall of Thanes"
+        }
+      },
       "class": "Priest",
       "dungeons": {},
       "gear": {
         "253887": {
           "name": "Novice Ardent's Sash",
           "quality": "RARE"
+        },
+        "271096": {
+          "name": "Aetherwisp Bracers",
+          "quality": "RARE"
         }
       },
-      "last_login": 1797368392000,
-      "level": 16,
+      "last_login": 1797381802000,
+      "level": 17,
       "professions": {
         "Cooking": 1,
         "First Aid": 1,
-        "Skinning": 117,
-        "Tailoring": 58
+        "Skinning": 118,
+        "Tailoring": 86
       },
       "race": "Human",
       "raids": {},
@@ -879,14 +889,19 @@
           "raw": 3487,
           "tier": 4
         },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
+        },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 3537,
+          "raw": 3637,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 3487,
+          "raw": 3687,
           "tier": 4
         },
         "Stormwind": {
@@ -897,19 +912,19 @@
       },
       "spec": "Holy",
       "stats": {
-        "critters": 14,
+        "critters": 19,
         "deaths": 4,
         "drinks": 26,
-        "flights": 11,
-        "food": 14,
+        "flights": 13,
+        "food": 16,
         "health_potions": 6,
         "hearths": 6,
-        "killing_blows": 551,
-        "mana_potions": 3,
-        "mobs": 670,
-        "quests": 107
+        "killing_blows": 552,
+        "mana_potions": 4,
+        "mobs": 769,
+        "quests": 112
       },
-      "xp": 10341
+      "xp": 8979
     }
   },
   "group": {},
