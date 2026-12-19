@@ -717,7 +717,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797577719000,
+      "last_login": 1797670824000,
       "level": 48,
       "professions": {
         "Cooking": 243,
@@ -877,6 +877,10 @@
           "name": "Aetherwisp Bracers",
           "quality": "RARE"
         },
+        "4320": {
+          "name": "Spidersilk Boots",
+          "quality": "RARE"
+        },
         "5201": {
           "name": "Emberstone Staff",
           "quality": "RARE"
@@ -886,20 +890,20 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797627787000,
+      "last_login": 1797670773000,
       "level": 21,
       "professions": {
         "Cooking": 1,
         "First Aid": 1,
         "Skinning": 122,
-        "Tailoring": 88
+        "Tailoring": 125
       },
       "race": "Human",
       "raids": {},
       "reputations": {
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3990,
+          "raw": 4190,
           "tier": 4
         },
         "Gadgetzan": {
@@ -909,35 +913,35 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 4258,
+          "raw": 4458,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 4340,
+          "raw": 4540,
           "tier": 4
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 12361,
+          "raw": 13161,
           "tier": 5
         }
       },
       "spec": "Holy",
       "stats": {
         "critters": 23,
-        "deaths": 9,
-        "drinks": 48,
-        "flights": 20,
-        "food": 22,
+        "deaths": 11,
+        "drinks": 55,
+        "flights": 21,
+        "food": 23,
         "health_potions": 8,
         "hearths": 10,
-        "killing_blows": 705,
-        "mana_potions": 7,
-        "mobs": 1318,
-        "quests": 146
+        "killing_blows": 728,
+        "mana_potions": 9,
+        "mobs": 1421,
+        "quests": 152
       },
-      "xp": 2972
+      "xp": 24430
     }
   },
   "group": {},
