@@ -231,6 +231,7 @@
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62354": "Explore Riverglades",
+        "765": "Explore Badlands",
         "779": "Explore Loch Modan",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
@@ -269,7 +270,8 @@
         "Explore Wetlands",
         "Expert Blacksmith",
         "Explore Riverglades",
-        "Experienced Paladin"
+        "Experienced Paladin",
+        "Explore Badlands"
       ],
       "gear": {
         "11086": {
@@ -337,14 +339,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797522976000,
-      "level": 48,
+      "last_login": 1797726484000,
+      "level": 50,
       "professions": {
         "Blacksmithing": 225,
         "Cooking": 150,
         "First Aid": 14,
         "Fishing": 167,
-        "Mining": 245
+        "Mining": 254
       },
       "race": "Dwarf",
       "raids": {},
@@ -361,7 +363,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4668,
+          "raw": 4918,
           "tier": 4
         },
         "Brotherhood of the Horse": {
@@ -375,18 +377,18 @@
           "tier": 3
         },
         "Darnassus": {
-          "name": "Friendly",
-          "raw": 8620,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9188,
+          "tier": 5
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4051,
+          "raw": 4301,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5696,
+          "raw": 5996,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -396,12 +398,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 13161,
+          "raw": 13486,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 18418,
+          "raw": 19343,
           "tier": 5
         },
         "Kirin Tor": {
@@ -416,12 +418,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5416,
+          "raw": 5666,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4051,
+          "raw": 4301,
           "tier": 4
         },
         "Silverwing Sentinels": {
@@ -431,7 +433,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 18532,
+          "raw": 18988,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -447,20 +449,20 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 43,
-        "deaths": 37,
-        "drinks": 247,
-        "flights": 82,
-        "food": 71,
-        "health_potions": 81,
-        "hearths": 48,
+        "critters": 45,
+        "deaths": 42,
+        "drinks": 268,
+        "flights": 90,
+        "food": 77,
+        "health_potions": 88,
+        "hearths": 51,
         "honorable_kills": 50,
-        "killing_blows": 3221,
-        "mana_potions": 21,
-        "mobs": 7392,
-        "quests": 616
+        "killing_blows": 3299,
+        "mana_potions": 22,
+        "mobs": 7597,
+        "quests": 643
       },
-      "xp": 102435
+      "xp": 706
     },
     "us:kolsch-conjurer": {
       "achievements": {
@@ -564,6 +566,7 @@
         "62021": "Journeyman Engineer",
         "62022": "Expert Engineer",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
         "627": "Explore Dun Morogh",
         "761": "Explore Arathi Highlands",
@@ -604,6 +607,11 @@
           "boss": "Aku'mai",
           "count": 1,
           "instance": "Blackfathom Deeps"
+        },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
         },
         "6140": {
           "boss": "Mekgineer Thermaplugg",
@@ -653,7 +661,8 @@
         "Explore Riverglades",
         "Experienced Hunter",
         "Expert Engineer",
-        "Explore Arathi Highlands"
+        "Explore Arathi Highlands",
+        "Experienced Spelunker"
       ],
       "gear": {
         "12988": {
@@ -717,14 +726,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797670824000,
-      "level": 48,
+      "last_login": 1797726487000,
+      "level": 50,
       "professions": {
         "Cooking": 243,
         "Engineering": 235,
         "First Aid": 175,
         "Fishing": 176,
-        "Mining": 283
+        "Mining": 286
       },
       "race": "Dwarf",
       "raids": {},
@@ -746,7 +755,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4085,
+          "raw": 4235,
           "tier": 4
         },
         "Brotherhood of the Horse": {
@@ -761,27 +770,27 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 8035,
+          "raw": 8903,
           "tier": 4
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3900,
+          "raw": 4050,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5575,
+          "raw": 5800,
           "tier": 4
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 12571,
+          "raw": 13083,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 17785,
+          "raw": 18897,
           "tier": 5
         },
         "Kirin Tor": {
@@ -791,12 +800,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5090,
+          "raw": 5240,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4025,
+          "raw": 4250,
           "tier": 4
         },
         "Silverwing Sentinels": {
@@ -806,7 +815,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 14661,
+          "raw": 15305,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -822,20 +831,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 80,
-        "deaths": 63,
-        "drinks": 326,
-        "flights": 172,
-        "food": 133,
-        "health_potions": 65,
-        "hearths": 48,
+        "critters": 82,
+        "deaths": 70,
+        "drinks": 358,
+        "flights": 187,
+        "food": 145,
+        "health_potions": 66,
+        "hearths": 53,
         "honorable_kills": 52,
-        "killing_blows": 4929,
-        "mana_potions": 16,
-        "mobs": 9441,
-        "quests": 581
+        "killing_blows": 5153,
+        "mana_potions": 18,
+        "mobs": 9878,
+        "quests": 608
       },
-      "xp": 128727
+      "xp": 26282
     },
     "us:tired-oftanks": {
       "achievements": {
@@ -953,6 +962,7 @@
         "62021": "Journeyman Engineer",
         "62022": "Expert Engineer",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
         "627": "Explore Dun Morogh",
         "761": "Explore Arathi Highlands",
@@ -984,6 +994,7 @@
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62354": "Explore Riverglades",
+        "765": "Explore Badlands",
         "779": "Explore Loch Modan",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
