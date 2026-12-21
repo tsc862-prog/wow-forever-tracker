@@ -262,6 +262,11 @@
           "boss": "Durgen Dirgehammer",
           "count": 1,
           "instance": "Hall of Thanes"
+        },
+        "63575": {
+          "boss": "Blazeroar",
+          "count": 2,
+          "instance": "Alcaz Prison"
         }
       },
       "class": "Paladin",
@@ -302,6 +307,14 @@
           "name": "Theka's Last Breath",
           "quality": "RARE"
         },
+        "276743": {
+          "name": "Fingerbreaker Stamp",
+          "quality": "RARE"
+        },
+        "279833": {
+          "name": "Courier's Clasp",
+          "quality": "RARE"
+        },
         "279850": {
           "name": "Curio-Adorned Necklace",
           "quality": "RARE"
@@ -339,14 +352,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797791480000,
-      "level": 50,
+      "last_login": 1797834098000,
+      "level": 52,
       "professions": {
         "Blacksmithing": 225,
         "Cooking": 150,
         "First Aid": 14,
-        "Fishing": 167,
-        "Mining": 256
+        "Fishing": 170,
+        "Mining": 270
       },
       "race": "Dwarf",
       "raids": {},
@@ -383,7 +396,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9293,
+          "raw": 9512,
           "tier": 5
         },
         "Everlook": {
@@ -403,17 +416,17 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 13591,
+          "raw": 13810,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 19448,
+          "raw": 19742,
           "tier": 5
         },
         "Kirin Tor": {
           "name": "Neutral",
-          "raw": 260,
+          "raw": 560,
           "tier": 3
         },
         "Magram Clan Centaur": {
@@ -436,9 +449,14 @@
           "raw": 255,
           "tier": 3
         },
+        "Stormpike Guard": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
-          "raw": 19408,
+          "raw": 20208,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -454,20 +472,20 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 46,
-        "deaths": 42,
-        "drinks": 281,
-        "flights": 94,
-        "food": 83,
+        "critters": 47,
+        "deaths": 43,
+        "drinks": 299,
+        "flights": 102,
+        "food": 87,
         "health_potions": 88,
-        "hearths": 51,
+        "hearths": 53,
         "honorable_kills": 50,
-        "killing_blows": 3398,
-        "mana_potions": 22,
-        "mobs": 7698,
-        "quests": 665
+        "killing_blows": 3545,
+        "mana_potions": 26,
+        "mobs": 8102,
+        "quests": 693
       },
-      "xp": 110346
+      "xp": 67272
     },
     "us:kolsch-conjurer": {
       "achievements": {
@@ -643,6 +661,11 @@
           "count": 1,
           "instance": "Hall of Thanes"
         },
+        "63575": {
+          "boss": "Blazeroar",
+          "count": 2,
+          "instance": "Alcaz Prison"
+        },
         "63589": {
           "boss": "Lyn the Ignored",
           "count": 1,
@@ -731,14 +754,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797726487000,
-      "level": 50,
+      "last_login": 1797834177000,
+      "level": 51,
       "professions": {
         "Cooking": 243,
         "Engineering": 235,
         "First Aid": 175,
-        "Fishing": 176,
-        "Mining": 286
+        "Fishing": 179,
+        "Mining": 292
       },
       "race": "Dwarf",
       "raids": {},
@@ -774,9 +797,9 @@
           "tier": 3
         },
         "Darnassus": {
-          "name": "Friendly",
-          "raw": 8903,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9122,
+          "tier": 5
         },
         "Everlook": {
           "name": "Friendly",
@@ -790,17 +813,17 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 13083,
+          "raw": 13302,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 18897,
+          "raw": 19191,
           "tier": 5
         },
         "Kirin Tor": {
           "name": "Neutral",
-          "raw": 628,
+          "raw": 928,
           "tier": 3
         },
         "Powderfuse": {
@@ -820,7 +843,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 15305,
+          "raw": 16105,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -836,20 +859,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 82,
-        "deaths": 70,
-        "drinks": 358,
-        "flights": 187,
-        "food": 145,
-        "health_potions": 66,
-        "hearths": 53,
+        "critters": 83,
+        "deaths": 71,
+        "drinks": 379,
+        "flights": 199,
+        "food": 154,
+        "health_potions": 68,
+        "hearths": 56,
         "honorable_kills": 52,
-        "killing_blows": 5153,
-        "mana_potions": 18,
-        "mobs": 9878,
-        "quests": 608
+        "killing_blows": 5276,
+        "mana_potions": 20,
+        "mobs": 10263,
+        "quests": 634
       },
-      "xp": 26282
+      "xp": 91389
     },
     "us:tired-oftanks": {
       "achievements": {
