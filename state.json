@@ -701,6 +701,14 @@
           "name": "Stoneraven",
           "quality": "RARE"
         },
+        "13130": {
+          "name": "Windrunner Legguards",
+          "quality": "RARE"
+        },
+        "16681": {
+          "name": "Beaststalker's Bindings",
+          "quality": "RARE"
+        },
         "1936": {
           "name": "Goblin Screwdriver",
           "quality": "RARE"
@@ -754,14 +762,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797843127000,
-      "level": 51,
+      "last_login": 1797895650000,
+      "level": 52,
       "professions": {
         "Cooking": 243,
         "Engineering": 236,
         "First Aid": 175,
-        "Fishing": 179,
-        "Mining": 292
+        "Fishing": 192,
+        "Mining": 293
       },
       "race": "Dwarf",
       "raids": {},
@@ -798,7 +806,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9335,
+          "raw": 9685,
           "tier": 5
         },
         "Everlook": {
@@ -813,12 +821,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 13357,
+          "raw": 13482,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 19253,
+          "raw": 19528,
           "tier": 5
         },
         "Kirin Tor": {
@@ -841,20 +849,20 @@
           "raw": 255,
           "tier": 3
         },
-        "Stormpike Guard": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16160,
+          "raw": 16285,
           "tier": 5
         },
         "Thorium Brotherhood": {
           "name": "Neutral",
           "raw": 700,
           "tier": 3
+        },
+        "Timbermaw Hold": {
+          "name": "Hostile",
+          "raw": -3300,
+          "tier": 1
         },
         "Wildhammer Clan": {
           "name": "Neutral",
@@ -865,19 +873,19 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 83,
-        "deaths": 71,
-        "drinks": 381,
-        "flights": 204,
-        "food": 157,
-        "health_potions": 70,
-        "hearths": 58,
+        "deaths": 74,
+        "drinks": 391,
+        "flights": 209,
+        "food": 169,
+        "health_potions": 74,
+        "hearths": 60,
         "honorable_kills": 52,
-        "killing_blows": 5293,
+        "killing_blows": 5438,
         "mana_potions": 20,
-        "mobs": 10279,
-        "quests": 639
+        "mobs": 10431,
+        "quests": 652
       },
-      "xp": 112696
+      "xp": 59796
     },
     "us:tired-oftanks": {
       "achievements": {
