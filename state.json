@@ -352,7 +352,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797958637000,
+      "last_login": 1797964943000,
       "level": 52,
       "professions": {
         "Blacksmithing": 225,
@@ -449,6 +449,11 @@
           "raw": 255,
           "tier": 3
         },
+        "Stormpike Guard": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
           "raw": 20208,
@@ -468,19 +473,19 @@
       "spec": "Protection",
       "stats": {
         "critters": 47,
-        "deaths": 43,
+        "deaths": 44,
         "drinks": 299,
-        "flights": 105,
+        "flights": 109,
         "food": 87,
         "health_potions": 88,
-        "hearths": 53,
+        "hearths": 54,
         "honorable_kills": 50,
-        "killing_blows": 3548,
+        "killing_blows": 3551,
         "mana_potions": 26,
-        "mobs": 8105,
-        "quests": 697
+        "mobs": 8108,
+        "quests": 701
       },
-      "xp": 79224
+      "xp": 102384
     },
     "us:kolsch-conjurer": {
       "achievements": {
