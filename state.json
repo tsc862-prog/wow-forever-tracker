@@ -352,13 +352,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797972520000,
+      "last_login": 1798042993000,
       "level": 52,
       "professions": {
         "Blacksmithing": 225,
         "Cooking": 150,
         "First Aid": 14,
-        "Fishing": 170,
+        "Fishing": 172,
         "Mining": 270
       },
       "race": "Dwarf",
@@ -470,17 +470,17 @@
         "critters": 47,
         "deaths": 44,
         "drinks": 299,
-        "flights": 111,
+        "flights": 113,
         "food": 87,
         "health_potions": 88,
-        "hearths": 55,
+        "hearths": 56,
         "honorable_kills": 50,
-        "killing_blows": 3551,
+        "killing_blows": 3580,
         "mana_potions": 26,
-        "mobs": 8108,
+        "mobs": 8137,
         "quests": 705
       },
-      "xp": 106906
+      "xp": 112308
     },
     "us:kolsch-conjurer": {
       "achievements": {
