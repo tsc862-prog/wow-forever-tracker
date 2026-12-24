@@ -604,6 +604,7 @@
         "61992": "Experienced Hunter",
         "62021": "Journeyman Engineer",
         "62022": "Expert Engineer",
+        "62023": "Artisan Engineer",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
@@ -713,7 +714,8 @@
         "Expert Engineer",
         "Explore Arathi Highlands",
         "Experienced Spelunker",
-        "Explore Un'Goro Crater"
+        "Explore Un'Goro Crater",
+        "Artisan Engineer"
       ],
       "gear": {
         "11124": {
@@ -734,6 +736,10 @@
         },
         "13146": {
           "name": "Shell Launcher Shotgun",
+          "quality": "RARE"
+        },
+        "16676": {
+          "name": "Beaststalker's Gloves",
           "quality": "RARE"
         },
         "16680": {
@@ -805,14 +811,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798085432000,
-      "level": 53,
+      "last_login": 1798142118000,
+      "level": 54,
       "professions": {
         "Cooking": 243,
-        "Engineering": 236,
+        "Engineering": 300,
         "First Aid": 175,
         "Fishing": 192,
-        "Mining": 297
+        "Mining": 300
       },
       "race": "Dwarf",
       "raids": {},
@@ -834,13 +840,18 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4235,
+          "raw": 4285,
           "tier": 4
         },
         "Brotherhood of the Horse": {
           "name": "Friendly",
           "raw": 6366,
           "tier": 4
+        },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Darkmoon Faire": {
           "name": "Neutral",
@@ -854,12 +865,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4050,
+          "raw": 4100,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5800,
+          "raw": 5900,
           "tier": 4
         },
         "Gnomeregan Exiles": {
@@ -879,22 +890,17 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5240,
+          "raw": 5290,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4250,
+          "raw": 4300,
           "tier": 4
         },
         "Silverwing Sentinels": {
           "name": "Neutral",
           "raw": 255,
-          "tier": 3
-        },
-        "Stormpike Guard": {
-          "name": "Neutral",
-          "raw": 0,
           "tier": 3
         },
         "Stormwind": {
@@ -922,18 +928,18 @@
       "stats": {
         "critters": 90,
         "deaths": 78,
-        "drinks": 404,
-        "flights": 232,
-        "food": 173,
+        "drinks": 405,
+        "flights": 240,
+        "food": 174,
         "health_potions": 77,
-        "hearths": 66,
+        "hearths": 67,
         "honorable_kills": 52,
-        "killing_blows": 5603,
+        "killing_blows": 5626,
         "mana_potions": 21,
-        "mobs": 10876,
-        "quests": 681
+        "mobs": 10898,
+        "quests": 682
       },
-      "xp": 153526
+      "xp": 5148
     },
     "us:tired-oftanks": {
       "achievements": {
@@ -1051,6 +1057,7 @@
         "61992": "Experienced Hunter",
         "62021": "Journeyman Engineer",
         "62022": "Expert Engineer",
+        "62023": "Artisan Engineer",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
