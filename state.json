@@ -658,6 +658,11 @@
           "count": 1,
           "instance": "Gnomeregan"
         },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -711,6 +716,10 @@
         "Explore Un'Goro Crater"
       ],
       "gear": {
+        "11124": {
+          "name": "Helm of Exile",
+          "quality": "RARE"
+        },
         "12988": {
           "name": "Starsight Tunic",
           "quality": "RARE"
@@ -723,6 +732,10 @@
           "name": "Windrunner Legguards",
           "quality": "RARE"
         },
+        "13146": {
+          "name": "Shell Launcher Shotgun",
+          "quality": "RARE"
+        },
         "16680": {
           "name": "Beaststalker's Belt",
           "quality": "RARE"
@@ -733,6 +746,14 @@
         },
         "1936": {
           "name": "Goblin Screwdriver",
+          "quality": "RARE"
+        },
+        "19991": {
+          "name": "Devilsaur Eye",
+          "quality": "RARE"
+        },
+        "19992": {
+          "name": "Devilsaur Tooth",
           "quality": "RARE"
         },
         "271716": {
@@ -784,7 +805,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798012547000,
+      "last_login": 1798085432000,
       "level": 53,
       "professions": {
         "Cooking": 243,
@@ -828,7 +849,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9953,
+          "raw": 10028,
           "tier": 5
         },
         "Everlook": {
@@ -843,12 +864,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 13601,
+          "raw": 13676,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 19853,
+          "raw": 20153,
           "tier": 5
         },
         "Kirin Tor": {
@@ -871,9 +892,14 @@
           "raw": 255,
           "tier": 3
         },
+        "Stormpike Guard": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16403,
+          "raw": 16478,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -894,20 +920,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 83,
-        "deaths": 77,
-        "drinks": 397,
-        "flights": 223,
-        "food": 172,
+        "critters": 90,
+        "deaths": 78,
+        "drinks": 404,
+        "flights": 232,
+        "food": 173,
         "health_potions": 77,
-        "hearths": 65,
+        "hearths": 66,
         "honorable_kills": 52,
-        "killing_blows": 5524,
+        "killing_blows": 5603,
         "mana_potions": 21,
-        "mobs": 10514,
-        "quests": 670
+        "mobs": 10876,
+        "quests": 681
       },
-      "xp": 10448
+      "xp": 153526
     },
     "us:tired-oftanks": {
       "achievements": {
