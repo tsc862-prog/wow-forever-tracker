@@ -253,6 +253,11 @@
           "count": 1,
           "instance": "Gnomeregan"
         },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 2,
@@ -281,6 +286,18 @@
       "gear": {
         "11086": {
           "name": "Jang'thraze the Protector",
+          "quality": "RARE"
+        },
+        "11123": {
+          "name": "Rainstrider Leggings",
+          "quality": "RARE"
+        },
+        "20505": {
+          "name": "Chivalrous Signet",
+          "quality": "RARE"
+        },
+        "20512": {
+          "name": "Sanctified Orb",
           "quality": "RARE"
         },
         "250524": {
@@ -347,18 +364,22 @@
           "name": "Electrocutioner Leg",
           "quality": "RARE"
         },
+        "9534": {
+          "name": "Engineer's Guild Headpiece",
+          "quality": "RARE"
+        },
         "9538": {
           "name": "Talvash's Gold Ring",
           "quality": "RARE"
         }
       },
-      "last_login": 1798048038000,
-      "level": 52,
+      "last_login": 1798084478000,
+      "level": 53,
       "professions": {
         "Blacksmithing": 225,
         "Cooking": 150,
         "First Aid": 14,
-        "Fishing": 172,
+        "Fishing": 176,
         "Mining": 270
       },
       "race": "Dwarf",
@@ -366,7 +387,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 920,
+          "raw": 1070,
           "tier": 3
         },
         "Azeroth Commerce Authority": {
@@ -396,7 +417,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9556,
+          "raw": 9606,
           "tier": 5
         },
         "Everlook": {
@@ -416,12 +437,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 13853,
+          "raw": 13903,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 19917,
+          "raw": 20117,
           "tier": 5
         },
         "Kirin Tor": {
@@ -451,7 +472,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 20252,
+          "raw": 20302,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -465,22 +486,22 @@
           "tier": 3
         }
       },
-      "spec": "Protection",
+      "spec": "Holy",
       "stats": {
-        "critters": 47,
+        "critters": 54,
         "deaths": 44,
-        "drinks": 299,
-        "flights": 115,
-        "food": 87,
+        "drinks": 307,
+        "flights": 120,
+        "food": 88,
         "health_potions": 88,
         "hearths": 57,
         "honorable_kills": 50,
-        "killing_blows": 3580,
+        "killing_blows": 3593,
         "mana_potions": 26,
-        "mobs": 8137,
-        "quests": 707
+        "mobs": 8490,
+        "quests": 714
       },
-      "xp": 115458
+      "xp": 81351
     },
     "us:kolsch-conjurer": {
       "achievements": {
