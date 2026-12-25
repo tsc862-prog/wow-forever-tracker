@@ -811,7 +811,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798142118000,
+      "last_login": 1798180787000,
       "level": 54,
       "professions": {
         "Cooking": 243,
@@ -850,7 +850,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 0,
+          "raw": 75,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -928,18 +928,18 @@
       "stats": {
         "critters": 90,
         "deaths": 78,
-        "drinks": 405,
+        "drinks": 408,
         "flights": 240,
-        "food": 174,
-        "health_potions": 77,
+        "food": 176,
+        "health_potions": 78,
         "hearths": 67,
         "honorable_kills": 52,
-        "killing_blows": 5626,
+        "killing_blows": 5650,
         "mana_potions": 21,
-        "mobs": 10898,
-        "quests": 682
+        "mobs": 10922,
+        "quests": 683
       },
-      "xp": 5148
+      "xp": 25606
     },
     "us:tired-oftanks": {
       "achievements": {
