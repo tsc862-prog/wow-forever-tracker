@@ -373,14 +373,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798084478000,
+      "last_login": 1798235063000,
       "level": 53,
       "professions": {
         "Blacksmithing": 225,
         "Cooking": 150,
         "First Aid": 14,
         "Fishing": 176,
-        "Mining": 270
+        "Mining": 272
       },
       "race": "Dwarf",
       "raids": {},
@@ -402,7 +402,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4918,
+          "raw": 5018,
           "tier": 4
         },
         "Brotherhood of the Horse": {
@@ -417,17 +417,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9606,
+          "raw": 9883,
           "tier": 5
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4301,
+          "raw": 4401,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5996,
+          "raw": 6096,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -437,12 +437,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 13903,
+          "raw": 14087,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 20117,
+          "raw": 20308,
           "tier": 5
         },
         "Kirin Tor": {
@@ -457,12 +457,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5666,
+          "raw": 5766,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4301,
+          "raw": 4401,
           "tier": 4
         },
         "Silverwing Sentinels": {
@@ -470,9 +470,14 @@
           "raw": 255,
           "tier": 3
         },
+        "Stormpike Guard": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
-          "raw": 20302,
+          "raw": 20411,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -486,22 +491,22 @@
           "tier": 3
         }
       },
-      "spec": "Holy",
+      "spec": "Protection",
       "stats": {
         "critters": 54,
-        "deaths": 44,
+        "deaths": 45,
         "drinks": 307,
-        "flights": 120,
+        "flights": 124,
         "food": 88,
-        "health_potions": 88,
-        "hearths": 57,
+        "health_potions": 89,
+        "hearths": 59,
         "honorable_kills": 50,
-        "killing_blows": 3593,
+        "killing_blows": 3641,
         "mana_potions": 26,
-        "mobs": 8490,
-        "quests": 714
+        "mobs": 8546,
+        "quests": 728
       },
-      "xp": 81351
+      "xp": 148474
     },
     "us:kolsch-conjurer": {
       "achievements": {
