@@ -243,6 +243,11 @@
           "count": 1,
           "instance": "Zul'Farrak"
         },
+        "1095": {
+          "boss": "Emperor Dagran Thaurissan",
+          "count": 1,
+          "instance": "Blackrock Depths"
+        },
         "15029": {
           "boss": "Bazil Thredd",
           "count": 1,
@@ -290,6 +295,10 @@
         },
         "11123": {
           "name": "Rainstrider Leggings",
+          "quality": "RARE"
+        },
+        "11842": {
+          "name": "Lead Surveyor's Mantle",
           "quality": "RARE"
         },
         "20505": {
@@ -373,14 +382,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798349344000,
-      "level": 55,
+      "last_login": 1798405837000,
+      "level": 56,
       "professions": {
-        "Blacksmithing": 232,
+        "Blacksmithing": 247,
         "Cooking": 150,
         "First Aid": 14,
         "Fishing": 176,
-        "Mining": 283
+        "Mining": 286
       },
       "race": "Dwarf",
       "raids": {},
@@ -402,7 +411,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5593,
+          "raw": 5693,
           "tier": 4
         },
         "Brotherhood of the Horse": {
@@ -417,17 +426,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9921,
+          "raw": 10146,
           "tier": 5
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5501,
+          "raw": 5651,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6671,
+          "raw": 6771,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -437,12 +446,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 14117,
+          "raw": 14342,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 20421,
+          "raw": 20721,
           "tier": 5
         },
         "Kirin Tor": {
@@ -457,12 +466,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6341,
+          "raw": 6441,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5026,
+          "raw": 5126,
           "tier": 4
         },
         "Silverwing Sentinels": {
@@ -472,7 +481,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 20441,
+          "raw": 20741,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -482,7 +491,7 @@
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -2725,
+          "raw": -2335,
           "tier": 2
         },
         "Wildhammer Clan": {
@@ -491,22 +500,22 @@
           "tier": 3
         }
       },
-      "spec": "Protection",
+      "spec": "Holy",
       "stats": {
-        "critters": 56,
-        "deaths": 45,
-        "drinks": 311,
-        "flights": 127,
-        "food": 93,
-        "health_potions": 90,
-        "hearths": 61,
+        "critters": 62,
+        "deaths": 46,
+        "drinks": 321,
+        "flights": 133,
+        "food": 98,
+        "health_potions": 91,
+        "hearths": 63,
         "honorable_kills": 50,
-        "killing_blows": 3784,
-        "mana_potions": 26,
-        "mobs": 8825,
-        "quests": 760
+        "killing_blows": 3924,
+        "mana_potions": 27,
+        "mobs": 9705,
+        "quests": 783
       },
-      "xp": 21562
+      "xp": 74255
     },
     "us:kolsch-conjurer": {
       "achievements": {
