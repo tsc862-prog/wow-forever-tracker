@@ -816,7 +816,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798357606000,
+      "last_login": 1798368987000,
       "level": 55,
       "professions": {
         "Cooking": 243,
@@ -908,11 +908,6 @@
           "raw": 255,
           "tier": 3
         },
-        "Stormpike Guard": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Stormwind": {
           "name": "Honored",
           "raw": 16571,
@@ -972,9 +967,14 @@
         "854": "Explore Un'Goro Crater"
       },
       "boss_kills": {
+        "15029": {
+          "boss": "Bazil Thredd",
+          "count": 2,
+          "instance": "Stormwind Stockade"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
-          "count": 1,
+          "count": 2,
           "instance": "Deadmines"
         },
         "63573": {
@@ -986,12 +986,24 @@
       "class": "Priest",
       "dungeons": {},
       "gear": {
+        "2280": {
+          "name": "Kam's Walking Stick",
+          "quality": "RARE"
+        },
         "253887": {
           "name": "Novice Ardent's Sash",
           "quality": "RARE"
         },
         "271096": {
           "name": "Aetherwisp Bracers",
+          "quality": "RARE"
+        },
+        "273806": {
+          "name": "Dark Horde Band",
+          "quality": "RARE"
+        },
+        "273808": {
+          "name": "Bridgebreaker Bindings",
           "quality": "RARE"
         },
         "4320": {
@@ -1007,25 +1019,20 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798329832000,
-      "level": 23,
+      "last_login": 1798368641000,
+      "level": 24,
       "professions": {
         "Cooking": 1,
         "First Aid": 1,
         "Skinning": 140,
-        "Tailoring": 125
+        "Tailoring": 137
       },
       "race": "Human",
       "raids": {},
       "reputations": {
-        "Booty Bay": {
-          "name": "Neutral",
-          "raw": 500,
-          "tier": 3
-        },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 4265,
+          "raw": 4465,
           "tier": 4
         },
         "Gadgetzan": {
@@ -1035,35 +1042,35 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 4533,
+          "raw": 4733,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 4615,
+          "raw": 4815,
           "tier": 4
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 13486,
+          "raw": 14286,
           "tier": 5
         }
       },
       "spec": "Holy",
       "stats": {
-        "critters": 23,
-        "deaths": 11,
-        "drinks": 65,
-        "flights": 27,
-        "food": 32,
+        "critters": 27,
+        "deaths": 12,
+        "drinks": 79,
+        "flights": 33,
+        "food": 34,
         "health_potions": 10,
-        "hearths": 13,
-        "killing_blows": 848,
-        "mana_potions": 12,
-        "mobs": 1586,
-        "quests": 168
+        "hearths": 15,
+        "killing_blows": 867,
+        "mana_potions": 13,
+        "mobs": 1937,
+        "quests": 181
       },
-      "xp": 7024
+      "xp": 18924
     }
   },
   "group": {},
