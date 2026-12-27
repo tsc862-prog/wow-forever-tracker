@@ -650,6 +650,11 @@
           "count": 2,
           "instance": "Zul'Farrak"
         },
+        "1095": {
+          "boss": "Emperor Dagran Thaurissan",
+          "count": 1,
+          "instance": "Blackrock Depths"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -778,6 +783,10 @@
           "name": "Devilsaur Tooth",
           "quality": "RARE"
         },
+        "22241": {
+          "name": "Dark Warder's Pauldrons",
+          "quality": "RARE"
+        },
         "271716": {
           "name": "Explorer's League Dustcover",
           "quality": "RARE"
@@ -827,8 +836,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798375230000,
-      "level": 55,
+      "last_login": 1798406588000,
+      "level": 56,
       "professions": {
         "Cooking": 243,
         "Engineering": 300,
@@ -876,7 +885,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10241,
+          "raw": 10391,
           "tier": 5
         },
         "Everlook": {
@@ -891,12 +900,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 13768,
+          "raw": 14068,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 20328,
+          "raw": 20628,
           "tier": 5
         },
         "Kirin Tor": {
@@ -921,7 +930,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16571,
+          "raw": 16871,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -943,19 +952,19 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 92,
-        "deaths": 82,
-        "drinks": 417,
-        "flights": 247,
+        "deaths": 83,
+        "drinks": 436,
+        "flights": 251,
         "food": 181,
-        "health_potions": 84,
-        "hearths": 69,
+        "health_potions": 85,
+        "hearths": 71,
         "honorable_kills": 52,
-        "killing_blows": 5809,
-        "mana_potions": 24,
-        "mobs": 11211,
-        "quests": 725
+        "killing_blows": 5945,
+        "mana_potions": 25,
+        "mobs": 11955,
+        "quests": 738
       },
-      "xp": 71039
+      "xp": 68296
     },
     "us:tired-oftanks": {
       "achievements": {
