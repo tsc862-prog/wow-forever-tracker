@@ -607,9 +607,11 @@
       "achievements": {
         "61989": "Novice Hunter",
         "61992": "Experienced Hunter",
+        "62000": "Novice Priest",
         "62021": "Journeyman Engineer",
         "62022": "Expert Engineer",
         "62023": "Artisan Engineer",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
@@ -816,7 +818,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798368987000,
+      "last_login": 1798375230000,
       "level": 55,
       "professions": {
         "Cooking": 243,
