@@ -989,6 +989,83 @@
       },
       "xp": 68296
     },
+    "us:tired-imp": {
+      "achievements": {
+        "61989": "Novice Hunter",
+        "61992": "Experienced Hunter",
+        "62000": "Novice Priest",
+        "62021": "Journeyman Engineer",
+        "62022": "Expert Engineer",
+        "62023": "Artisan Engineer",
+        "62028": "Journeyman Tailor",
+        "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
+        "62354": "Explore Riverglades",
+        "627": "Explore Dun Morogh",
+        "761": "Explore Arathi Highlands",
+        "765": "Explore Badlands",
+        "778": "Explore Duskwood",
+        "779": "Explore Loch Modan",
+        "780": "Explore Redridge Mountains",
+        "841": "Explore Wetlands",
+        "846": "Explore Thousand Needles",
+        "854": "Explore Un'Goro Crater"
+      },
+      "boss_kills": {},
+      "class": "Warlock",
+      "dungeons": {},
+      "gear": {},
+      "last_login": 1798449597000,
+      "level": 11,
+      "professions": {
+        "Alchemy": 66,
+        "Cooking": 1,
+        "First Aid": 1,
+        "Herbalism": 46
+      },
+      "race": "Gnome",
+      "raids": {},
+      "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 200,
+          "tier": 3
+        },
+        "Darnassus": {
+          "name": "Friendly",
+          "raw": 3275,
+          "tier": 4
+        },
+        "Gnomeregan Exiles": {
+          "name": "Friendly",
+          "raw": 6516,
+          "tier": 4
+        },
+        "Ironforge": {
+          "name": "Friendly",
+          "raw": 6053,
+          "tier": 4
+        },
+        "Stormwind": {
+          "name": "Friendly",
+          "raw": 3275,
+          "tier": 4
+        }
+      },
+      "spec": "Affliction",
+      "stats": {
+        "deaths": 1,
+        "drinks": 6,
+        "flights": 5,
+        "food": 7,
+        "health_potions": 2,
+        "hearths": 2,
+        "killing_blows": 206,
+        "mobs": 220,
+        "quests": 50
+      },
+      "xp": 4916
+    },
     "us:tired-oftanks": {
       "achievements": {
         "61989": "Novice Hunter",
@@ -1418,6 +1495,16 @@
           "quests": 738
         },
         "xp": 68296
+      },
+      "us:tired-imp": {
+        "achievements": 0,
+        "clears": {},
+        "epics": [],
+        "level": 1,
+        "professions": {},
+        "rep": {},
+        "stats": {},
+        "xp": 0
       },
       "us:tired-oftanks": {
         "achievements": 2,
