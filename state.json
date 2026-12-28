@@ -301,6 +301,14 @@
           "name": "Lead Surveyor's Mantle",
           "quality": "RARE"
         },
+        "16722": {
+          "name": "Lightforge Bracers",
+          "quality": "RARE"
+        },
+        "16723": {
+          "name": "Lightforge Belt",
+          "quality": "RARE"
+        },
         "20505": {
           "name": "Chivalrous Signet",
           "quality": "RARE"
@@ -382,7 +390,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798405837000,
+      "last_login": 1798434700000,
       "level": 56,
       "professions": {
         "Blacksmithing": 247,
@@ -411,13 +419,18 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5693,
+          "raw": 5780,
           "tier": 4
         },
         "Brotherhood of the Horse": {
           "name": "Friendly",
           "raw": 6366,
           "tier": 4
+        },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 275,
+          "tier": 3
         },
         "Darkmoon Faire": {
           "name": "Neutral",
@@ -426,17 +439,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10146,
+          "raw": 10391,
           "tier": 5
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5651,
+          "raw": 5814,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6771,
+          "raw": 6871,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -446,12 +459,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 14342,
+          "raw": 14478,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 20721,
+          "raw": 20857,
           "tier": 5
         },
         "Kirin Tor": {
@@ -466,22 +479,32 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6441,
+          "raw": 6529,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5126,
+          "raw": 5214,
           "tier": 4
+        },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Silverwing Sentinels": {
           "name": "Neutral",
           "raw": 255,
           "tier": 3
         },
+        "Stormpike Guard": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
-          "raw": 20741,
+          "raw": 20877,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -491,7 +514,7 @@
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -2335,
+          "raw": -2310,
           "tier": 2
         },
         "Wildhammer Clan": {
@@ -500,22 +523,22 @@
           "tier": 3
         }
       },
-      "spec": "Holy",
+      "spec": "Protection",
       "stats": {
         "critters": 62,
-        "deaths": 46,
-        "drinks": 321,
-        "flights": 133,
+        "deaths": 47,
+        "drinks": 322,
+        "flights": 144,
         "food": 98,
-        "health_potions": 91,
-        "hearths": 63,
+        "health_potions": 93,
+        "hearths": 64,
         "honorable_kills": 50,
-        "killing_blows": 3924,
+        "killing_blows": 3985,
         "mana_potions": 27,
-        "mobs": 9705,
-        "quests": 783
+        "mobs": 9775,
+        "quests": 800
       },
-      "xp": 74255
+      "xp": 147317
     },
     "us:kolsch-conjurer": {
       "achievements": {
