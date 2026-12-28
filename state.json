@@ -645,7 +645,8 @@
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "846": "Explore Thousand Needles",
-        "854": "Explore Un'Goro Crater"
+        "854": "Explore Un'Goro Crater",
+        "855": "Explore Moonglade"
       },
       "boss_kills": {
         "1092": {
@@ -749,7 +750,8 @@
         "Explore Arathi Highlands",
         "Experienced Spelunker",
         "Explore Un'Goro Crater",
-        "Artisan Engineer"
+        "Artisan Engineer",
+        "Explore Moonglade"
       ],
       "gear": {
         "11124": {
@@ -849,7 +851,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798437461000,
+      "last_login": 1798494478000,
       "level": 56,
       "professions": {
         "Cooking": 243,
@@ -888,7 +890,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 75,
+          "raw": 150,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -936,6 +938,11 @@
           "raw": 4850,
           "tier": 4
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Silverwing Sentinels": {
           "name": "Neutral",
           "raw": 255,
@@ -967,7 +974,7 @@
         "critters": 92,
         "deaths": 83,
         "drinks": 436,
-        "flights": 251,
+        "flights": 254,
         "food": 181,
         "health_potions": 85,
         "hearths": 71,
@@ -975,9 +982,9 @@
         "killing_blows": 5945,
         "mana_potions": 25,
         "mobs": 11955,
-        "quests": 738
+        "quests": 741
       },
-      "xp": 68296
+      "xp": 74262
     },
     "us:tired-imp": {
       "achievements": {
@@ -1215,7 +1222,8 @@
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "846": "Explore Thousand Needles",
-        "854": "Explore Un'Goro Crater"
+        "854": "Explore Un'Goro Crater",
+        "855": "Explore Moonglade"
       },
       "mounts": {
         "24": "White Ram",
