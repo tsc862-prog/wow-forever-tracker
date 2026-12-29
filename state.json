@@ -851,7 +851,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798494478000,
+      "last_login": 1798529960000,
       "level": 56,
       "professions": {
         "Cooking": 243,
@@ -938,11 +938,6 @@
           "raw": 4850,
           "tier": 4
         },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Silverwing Sentinels": {
           "name": "Neutral",
           "raw": 255,
@@ -960,7 +955,7 @@
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -2525,
+          "raw": -2485,
           "tier": 2
         },
         "Wildhammer Clan": {
@@ -973,18 +968,18 @@
       "stats": {
         "critters": 92,
         "deaths": 83,
-        "drinks": 436,
-        "flights": 254,
-        "food": 181,
-        "health_potions": 85,
-        "hearths": 71,
+        "drinks": 437,
+        "flights": 255,
+        "food": 182,
+        "health_potions": 87,
+        "hearths": 72,
         "honorable_kills": 52,
-        "killing_blows": 5945,
+        "killing_blows": 5954,
         "mana_potions": 25,
-        "mobs": 11955,
+        "mobs": 11968,
         "quests": 741
       },
-      "xp": 74262
+      "xp": 80536
     },
     "us:tired-imp": {
       "achievements": {
