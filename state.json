@@ -541,6 +541,7 @@
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62354": "Explore Riverglades",
+        "765": "Explore Badlands",
         "779": "Explore Loch Modan",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
@@ -560,6 +561,10 @@
         "Journeyman Enchanter"
       ],
       "gear": {
+        "253885": {
+          "name": "Novice Arcanist's Sash",
+          "quality": "RARE"
+        },
         "253897": {
           "name": "Pearly Boots",
           "quality": "RARE"
@@ -569,8 +574,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797185319000,
-      "level": 17,
+      "last_login": 1798564229000,
+      "level": 19,
       "professions": {
         "Cooking": 12,
         "Enchanting": 150,
@@ -584,46 +589,66 @@
           "raw": 2000,
           "tier": 3
         },
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3431,
+          "raw": 3631,
           "tier": 4
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 625,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 4181,
+          "raw": 4456,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 5368,
+          "raw": 6093,
           "tier": 4
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 7912,
+          "raw": 8112,
           "tier": 4
         }
       },
       "spec": "Arcane",
       "stats": {
         "critters": 5,
-        "deaths": 8,
-        "drinks": 89,
-        "flights": 4,
-        "food": 32,
+        "deaths": 9,
+        "drinks": 108,
+        "flights": 5,
+        "food": 43,
         "health_potions": 8,
         "hearths": 4,
-        "killing_blows": 499,
-        "mobs": 592,
-        "quests": 99
+        "killing_blows": 577,
+        "mobs": 689,
+        "quests": 113
       },
-      "xp": 4501
+      "xp": 1652
     },
     "us:mango-cartbrew": {
       "achievements": {
