@@ -876,7 +876,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798577893000,
+      "last_login": 1798587593000,
       "level": 56,
       "professions": {
         "Cooking": 243,
@@ -943,11 +943,6 @@
           "raw": 14068,
           "tier": 5
         },
-        "Guardians of Hyjal": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Ironforge": {
           "name": "Honored",
           "raw": 20628,
@@ -1007,7 +1002,7 @@
         "killing_blows": 5964,
         "mana_potions": 25,
         "mobs": 11978,
-        "quests": 746
+        "quests": 745
       },
       "xp": 108339
     },
