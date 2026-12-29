@@ -1001,62 +1001,60 @@
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "846": "Explore Thousand Needles",
-        "854": "Explore Un'Goro Crater"
+        "854": "Explore Un'Goro Crater",
+        "855": "Explore Moonglade"
       },
       "boss_kills": {},
       "class": "Warlock",
       "dungeons": {},
       "gear": {},
-      "last_login": 1798449597000,
-      "level": 11,
+      "last_login": 1798545180000,
+      "level": 15,
       "professions": {
-        "Alchemy": 66,
+        "Alchemy": 74,
         "Cooking": 1,
         "First Aid": 1,
-        "Herbalism": 46
+        "Herbalism": 62
       },
       "race": "Gnome",
       "raids": {},
       "reputations": {
-        "Argent Dawn": {
-          "name": "Neutral",
-          "raw": 200,
-          "tier": 3
-        },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3275,
+          "raw": 3590,
           "tier": 4
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 6516,
+          "raw": 6881,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 6053,
+          "raw": 6732,
           "tier": 4
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 3275,
+          "raw": 4521,
           "tier": 4
         }
       },
       "spec": "Affliction",
       "stats": {
-        "deaths": 1,
-        "drinks": 6,
-        "flights": 5,
-        "food": 7,
-        "health_potions": 2,
-        "hearths": 2,
-        "killing_blows": 206,
-        "mobs": 220,
-        "quests": 50
+        "critters": 3,
+        "deaths": 6,
+        "drinks": 33,
+        "flights": 11,
+        "food": 39,
+        "health_potions": 3,
+        "hearths": 5,
+        "killing_blows": 378,
+        "mana_potions": 2,
+        "mobs": 460,
+        "quests": 75
       },
-      "xp": 4916
+      "xp": 755
     },
     "us:tired-oftanks": {
       "achievements": {
