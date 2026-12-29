@@ -876,7 +876,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798529960000,
+      "last_login": 1798577893000,
       "level": 56,
       "professions": {
         "Cooking": 243,
@@ -905,7 +905,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4785,
+          "raw": 4860,
           "tier": 4
         },
         "Brotherhood of the Horse": {
@@ -930,18 +930,23 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5050,
+          "raw": 5200,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6400,
+          "raw": 6475,
           "tier": 4
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
           "raw": 14068,
           "tier": 5
+        },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Ironforge": {
           "name": "Honored",
@@ -955,12 +960,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5790,
+          "raw": 5865,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4850,
+          "raw": 4925,
           "tier": 4
         },
         "Silverwing Sentinels": {
@@ -992,19 +997,19 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 92,
-        "deaths": 83,
-        "drinks": 437,
-        "flights": 255,
-        "food": 182,
+        "deaths": 86,
+        "drinks": 439,
+        "flights": 260,
+        "food": 187,
         "health_potions": 87,
-        "hearths": 72,
+        "hearths": 73,
         "honorable_kills": 52,
-        "killing_blows": 5954,
+        "killing_blows": 5964,
         "mana_potions": 25,
-        "mobs": 11968,
-        "quests": 741
+        "mobs": 11978,
+        "quests": 746
       },
-      "xp": 80536
+      "xp": 108339
     },
     "us:tired-imp": {
       "achievements": {
