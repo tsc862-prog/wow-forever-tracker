@@ -704,7 +704,7 @@
         },
         "1095": {
           "boss": "Emperor Dagran Thaurissan",
-          "count": 1,
+          "count": 2,
           "instance": "Blackrock Depths"
         },
         "15028": {
@@ -800,6 +800,10 @@
           "name": "Blackveil Cape",
           "quality": "RARE"
         },
+        "11630": {
+          "name": "Rockshard Pellets",
+          "quality": "RARE"
+        },
         "12988": {
           "name": "Starsight Tunic",
           "quality": "RARE"
@@ -828,6 +832,10 @@
           "name": "Beaststalker's Bindings",
           "quality": "RARE"
         },
+        "18317": {
+          "name": "Tempest Talisman",
+          "quality": "RARE"
+        },
         "1936": {
           "name": "Goblin Screwdriver",
           "quality": "RARE"
@@ -842,6 +850,10 @@
         },
         "22241": {
           "name": "Dark Warder's Pauldrons",
+          "quality": "RARE"
+        },
+        "270120": {
+          "name": "Boots of Requite",
           "quality": "RARE"
         },
         "271716": {
@@ -893,8 +905,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798610291000,
-      "level": 57,
+      "last_login": 1798672688000,
+      "level": 58,
       "professions": {
         "Cooking": 243,
         "Engineering": 300,
@@ -942,7 +954,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10678,
+          "raw": 10716,
           "tier": 5
         },
         "Everlook": {
@@ -957,13 +969,13 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 14356,
+          "raw": 14393,
           "tier": 5
         },
         "Ironforge": {
-          "name": "Honored",
-          "raw": 20916,
-          "tier": 5
+          "name": "Revered",
+          "raw": 21066,
+          "tier": 6
         },
         "Kirin Tor": {
           "name": "Neutral",
@@ -990,20 +1002,10 @@
           "raw": 255,
           "tier": 3
         },
-        "Stormpike Guard": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Stormwind": {
           "name": "Honored",
-          "raw": 17571,
+          "raw": 17608,
           "tier": 5
-        },
-        "The League of Arathor": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Thorium Brotherhood": {
           "name": "Neutral",
@@ -1023,20 +1025,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 98,
-        "deaths": 89,
-        "drinks": 448,
-        "flights": 265,
-        "food": 190,
-        "health_potions": 89,
-        "hearths": 73,
+        "critters": 108,
+        "deaths": 92,
+        "drinks": 463,
+        "flights": 269,
+        "food": 191,
+        "health_potions": 93,
+        "hearths": 75,
         "honorable_kills": 52,
-        "killing_blows": 6063,
-        "mana_potions": 25,
-        "mobs": 12540,
-        "quests": 755
+        "killing_blows": 6301,
+        "mana_potions": 27,
+        "mobs": 13526,
+        "quests": 758
       },
-      "xp": 110385
+      "xp": 36596
     },
     "us:tired-imp": {
       "achievements": {
