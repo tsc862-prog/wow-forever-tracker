@@ -1061,57 +1061,82 @@
         "854": "Explore Un'Goro Crater",
         "855": "Explore Moonglade"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
+        },
+        "63573": {
+          "boss": "Durgen Dirgehammer",
+          "count": 1,
+          "instance": "Hall of Thanes"
+        }
+      },
       "class": "Warlock",
       "dungeons": {},
-      "gear": {},
-      "last_login": 1798591783000,
-      "level": 15,
+      "gear": {
+        "270261": {
+          "name": "Robes of the Disgraced Thane",
+          "quality": "RARE"
+        },
+        "273289": {
+          "name": "Ogre Loincloth",
+          "quality": "RARE"
+        }
+      },
+      "last_login": 1798627516000,
+      "level": 19,
       "professions": {
-        "Alchemy": 74,
+        "Alchemy": 84,
         "Cooking": 1,
         "First Aid": 1,
-        "Herbalism": 67
+        "Herbalism": 73
       },
       "race": "Gnome",
       "raids": {},
       "reputations": {
         "Darnassus": {
           "name": "Friendly",
-          "raw": 4237,
+          "raw": 6043,
           "tier": 4
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7277,
+          "raw": 8096,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 6941,
+          "raw": 7785,
           "tier": 4
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 4730,
+          "raw": 5542,
           "tier": 4
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 3,
-        "deaths": 7,
-        "drinks": 34,
-        "flights": 11,
-        "food": 40,
+        "critters": 8,
+        "deaths": 9,
+        "drinks": 51,
+        "flights": 16,
+        "food": 51,
         "health_potions": 3,
-        "hearths": 5,
-        "killing_blows": 438,
-        "mana_potions": 2,
-        "mobs": 519,
-        "quests": 85
+        "hearths": 7,
+        "killing_blows": 616,
+        "mana_potions": 4,
+        "mobs": 935,
+        "quests": 120
       },
-      "xp": 12709
+      "xp": 6575
     },
     "us:tired-oftanks": {
       "achievements": {
