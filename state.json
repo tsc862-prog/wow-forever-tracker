@@ -309,12 +309,20 @@
           "name": "Lightforge Belt",
           "quality": "RARE"
         },
+        "18309": {
+          "name": "Gloves of Restoration",
+          "quality": "RARE"
+        },
         "20505": {
           "name": "Chivalrous Signet",
           "quality": "RARE"
         },
         "20512": {
           "name": "Sanctified Orb",
+          "quality": "RARE"
+        },
+        "22234": {
+          "name": "Mantle of Lost Hope",
           "quality": "RARE"
         },
         "250524": {
@@ -390,14 +398,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798484187000,
+      "last_login": 1798610267000,
       "level": 57,
       "professions": {
         "Blacksmithing": 247,
         "Cooking": 150,
         "First Aid": 14,
         "Fishing": 176,
-        "Mining": 290
+        "Mining": 292
       },
       "race": "Dwarf",
       "raids": {},
@@ -429,7 +437,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 275,
+          "raw": 425,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -439,7 +447,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10441,
+          "raw": 10728,
           "tier": 5
         },
         "Everlook": {
@@ -459,13 +467,13 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 14528,
+          "raw": 14816,
           "tier": 5
         },
         "Ironforge": {
-          "name": "Honored",
-          "raw": 20907,
-          "tier": 5
+          "name": "Revered",
+          "raw": 21195,
+          "tier": 6
         },
         "Kirin Tor": {
           "name": "Neutral",
@@ -487,15 +495,20 @@
           "raw": 5264,
           "tier": 4
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 200,
+          "tier": 3
+        },
         "Silverwing Sentinels": {
           "name": "Neutral",
           "raw": 255,
           "tier": 3
         },
         "Stormwind": {
-          "name": "Honored",
-          "raw": 20927,
-          "tier": 5
+          "name": "Revered",
+          "raw": 21627,
+          "tier": 6
         },
         "Thorium Brotherhood": {
           "name": "Neutral",
@@ -513,22 +526,22 @@
           "tier": 3
         }
       },
-      "spec": "Protection",
+      "spec": "Holy",
       "stats": {
-        "critters": 62,
-        "deaths": 48,
-        "drinks": 323,
-        "flights": 149,
+        "critters": 68,
+        "deaths": 49,
+        "drinks": 343,
+        "flights": 155,
         "food": 99,
         "health_potions": 94,
-        "hearths": 66,
+        "hearths": 68,
         "honorable_kills": 50,
-        "killing_blows": 4023,
-        "mana_potions": 27,
-        "mobs": 9813,
-        "quests": 808
+        "killing_blows": 4059,
+        "mana_potions": 30,
+        "mobs": 10373,
+        "quests": 817
       },
-      "xp": 11016
+      "xp": 190917
     },
     "us:kolsch-conjurer": {
       "achievements": {
@@ -783,6 +796,10 @@
           "name": "Helm of Exile",
           "quality": "RARE"
         },
+        "11626": {
+          "name": "Blackveil Cape",
+          "quality": "RARE"
+        },
         "12988": {
           "name": "Starsight Tunic",
           "quality": "RARE"
@@ -876,8 +893,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798587703000,
-      "level": 56,
+      "last_login": 1798610291000,
+      "level": 57,
       "professions": {
         "Cooking": 243,
         "Engineering": 300,
@@ -915,7 +932,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 150,
+          "raw": 400,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -925,7 +942,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10391,
+          "raw": 10678,
           "tier": 5
         },
         "Everlook": {
@@ -940,12 +957,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 14068,
+          "raw": 14356,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 20628,
+          "raw": 20916,
           "tier": 5
         },
         "Kirin Tor": {
@@ -963,15 +980,30 @@
           "raw": 4925,
           "tier": 4
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 200,
+          "tier": 3
+        },
         "Silverwing Sentinels": {
           "name": "Neutral",
           "raw": 255,
           "tier": 3
         },
+        "Stormpike Guard": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16871,
+          "raw": 17571,
           "tier": 5
+        },
+        "The League of Arathor": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Thorium Brotherhood": {
           "name": "Neutral",
@@ -991,20 +1023,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 92,
-        "deaths": 86,
-        "drinks": 439,
-        "flights": 260,
-        "food": 187,
-        "health_potions": 87,
+        "critters": 98,
+        "deaths": 89,
+        "drinks": 448,
+        "flights": 265,
+        "food": 190,
+        "health_potions": 89,
         "hearths": 73,
         "honorable_kills": 52,
-        "killing_blows": 5964,
+        "killing_blows": 6063,
         "mana_potions": 25,
-        "mobs": 11978,
-        "quests": 745
+        "mobs": 12540,
+        "quests": 755
       },
-      "xp": 108339
+      "xp": 110385
     },
     "us:tired-imp": {
       "achievements": {
