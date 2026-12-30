@@ -587,7 +587,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798564229000,
+      "last_login": 1798648144000,
       "level": 19,
       "professions": {
         "Cooking": 12,
@@ -609,7 +609,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 3631,
+          "raw": 3681,
           "tier": 4
         },
         "Everlook": {
@@ -624,12 +624,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 4456,
+          "raw": 4506,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 6093,
+          "raw": 6281,
           "tier": 4
         },
         "Powderfuse": {
@@ -644,7 +644,7 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 8112,
+          "raw": 8200,
           "tier": 4
         }
       },
@@ -652,16 +652,16 @@
       "stats": {
         "critters": 5,
         "deaths": 9,
-        "drinks": 108,
+        "drinks": 111,
         "flights": 5,
-        "food": 43,
+        "food": 44,
         "health_potions": 8,
-        "hearths": 4,
-        "killing_blows": 577,
-        "mobs": 689,
-        "quests": 113
+        "hearths": 5,
+        "killing_blows": 601,
+        "mobs": 720,
+        "quests": 118
       },
-      "xp": 1652
+      "xp": 8697
     },
     "us:mango-cartbrew": {
       "achievements": {
