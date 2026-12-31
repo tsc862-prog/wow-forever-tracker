@@ -684,6 +684,7 @@
       "achievements": {
         "61989": "Novice Hunter",
         "61992": "Experienced Hunter",
+        "61993": "Master Hunter",
         "62000": "Novice Priest",
         "62021": "Journeyman Engineer",
         "62022": "Expert Engineer",
@@ -811,7 +812,8 @@
         "Experienced Spelunker",
         "Explore Un'Goro Crater",
         "Artisan Engineer",
-        "Explore Moonglade"
+        "Explore Moonglade",
+        "Master Hunter"
       ],
       "gear": {
         "11124": {
@@ -935,8 +937,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798690158000,
-      "level": 58,
+      "last_login": 1798707806000,
+      "level": 60,
       "professions": {
         "Cooking": 243,
         "Engineering": 300,
@@ -949,13 +951,18 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 750,
+          "raw": 815,
           "tier": 3
         },
         "Azeroth Commerce Authority": {
           "name": "Neutral",
           "raw": 2325,
           "tier": 3
+        },
+        "Barkskin Burrow": {
+          "name": "Unfriendly",
+          "raw": -1140,
+          "tier": 2
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -984,7 +991,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10871,
+          "raw": 10902,
           "tier": 5
         },
         "Everlook": {
@@ -999,7 +1006,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 14473,
+          "raw": 14505,
           "tier": 5
         },
         "Guardians of Hyjal": {
@@ -1009,7 +1016,7 @@
         },
         "Ironforge": {
           "name": "Revered",
-          "raw": 21146,
+          "raw": 21177,
           "tier": 6
         },
         "Kirin Tor": {
@@ -1039,7 +1046,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 17853,
+          "raw": 17978,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -1060,20 +1067,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 134,
+        "critters": 140,
         "deaths": 95,
-        "drinks": 477,
+        "drinks": 488,
         "flights": 272,
-        "food": 194,
-        "health_potions": 98,
-        "hearths": 77,
+        "food": 195,
+        "health_potions": 104,
+        "hearths": 78,
         "honorable_kills": 52,
-        "killing_blows": 6441,
-        "mana_potions": 37,
-        "mobs": 14077,
-        "quests": 770
+        "killing_blows": 6598,
+        "mana_potions": 41,
+        "mobs": 14378,
+        "quests": 819
       },
-      "xp": 186309
+      "xp": 0
     },
     "us:tired-imp": {
       "achievements": {
@@ -1320,6 +1327,7 @@
       "achievements": {
         "61989": "Novice Hunter",
         "61992": "Experienced Hunter",
+        "61993": "Master Hunter",
         "62000": "Novice Priest",
         "62021": "Journeyman Engineer",
         "62022": "Expert Engineer",
