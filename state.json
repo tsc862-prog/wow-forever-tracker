@@ -565,6 +565,7 @@
         "61502": "Novice Druid",
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
+        "61999": "Master Paladin",
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
@@ -604,7 +605,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798648144000,
+      "last_login": 1798736688000,
       "level": 19,
       "professions": {
         "Cooking": 12,
