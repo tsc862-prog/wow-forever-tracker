@@ -225,6 +225,7 @@
         "61502": "Novice Druid",
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
+        "61999": "Master Paladin",
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
@@ -263,6 +264,11 @@
           "count": 1,
           "instance": "Sunken Temple"
         },
+        "6145": {
+          "boss": "Overlord Wyrmthalak",
+          "count": 2,
+          "instance": "Lower Blackrock Spire"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 2,
@@ -286,7 +292,8 @@
         "Expert Blacksmith",
         "Explore Riverglades",
         "Experienced Paladin",
-        "Explore Badlands"
+        "Explore Badlands",
+        "Master Paladin"
       ],
       "gear": {
         "11086": {
@@ -398,27 +405,32 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798646311000,
-      "level": 58,
+      "last_login": 1798706635000,
+      "level": 60,
       "professions": {
         "Blacksmithing": 247,
         "Cooking": 150,
         "First Aid": 14,
         "Fishing": 176,
-        "Mining": 294
+        "Mining": 300
       },
       "race": "Dwarf",
       "raids": {},
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1292,
+          "raw": 1357,
           "tier": 3
         },
         "Azeroth Commerce Authority": {
           "name": "Neutral",
           "raw": 2000,
           "tier": 3
+        },
+        "Barkskin Burrow": {
+          "name": "Unfriendly",
+          "raw": -1135,
+          "tier": 2
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -447,7 +459,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10728,
+          "raw": 10885,
           "tier": 5
         },
         "Everlook": {
@@ -467,12 +479,17 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 14816,
+          "raw": 14897,
           "tier": 5
+        },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Ironforge": {
           "name": "Revered",
-          "raw": 21195,
+          "raw": 21276,
           "tier": 6
         },
         "Kirin Tor": {
@@ -507,7 +524,7 @@
         },
         "Stormwind": {
           "name": "Revered",
-          "raw": 21627,
+          "raw": 21877,
           "tier": 6
         },
         "Thorium Brotherhood": {
@@ -528,20 +545,20 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 68,
+        "critters": 100,
         "deaths": 49,
-        "drinks": 343,
-        "flights": 155,
-        "food": 99,
-        "health_potions": 94,
-        "hearths": 69,
+        "drinks": 379,
+        "flights": 158,
+        "food": 106,
+        "health_potions": 97,
+        "hearths": 71,
         "honorable_kills": 50,
-        "killing_blows": 4059,
-        "mana_potions": 30,
-        "mobs": 10373,
-        "quests": 820
+        "killing_blows": 4249,
+        "mana_potions": 34,
+        "mobs": 11199,
+        "quests": 875
       },
-      "xp": 4053
+      "xp": 0
     },
     "us:kolsch-conjurer": {
       "achievements": {
@@ -1295,7 +1312,9 @@
       "xp": 7186
     }
   },
-  "group": {},
+  "group": {
+    "first_to_max": "us:hefe-weizenson"
+  },
   "owners": {
     "gabe": {
       "achievements": {
@@ -1335,6 +1354,7 @@
         "61502": "Novice Druid",
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
+        "61999": "Master Paladin",
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
