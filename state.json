@@ -402,7 +402,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798736381000,
+      "last_login": 1798765684000,
       "level": 60,
       "professions": {
         "Blacksmithing": 247,
@@ -456,7 +456,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10937,
+          "raw": 10962,
           "tier": 5
         },
         "Everlook": {
@@ -476,17 +476,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 14950,
+          "raw": 14975,
           "tier": 5
-        },
-        "Guardians of Hyjal": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Ironforge": {
           "name": "Revered",
-          "raw": 21441,
+          "raw": 21541,
           "tier": 6
         },
         "Kirin Tor": {
@@ -521,7 +516,7 @@
         },
         "Stormwind": {
           "name": "Revered",
-          "raw": 21975,
+          "raw": 22000,
           "tier": 6
         },
         "Thorium Brotherhood": {
@@ -542,18 +537,18 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 100,
+        "critters": 110,
         "deaths": 51,
-        "drinks": 380,
-        "flights": 160,
+        "drinks": 381,
+        "flights": 162,
         "food": 107,
-        "health_potions": 98,
+        "health_potions": 99,
         "hearths": 72,
         "honorable_kills": 50,
-        "killing_blows": 4254,
+        "killing_blows": 4324,
         "mana_potions": 35,
-        "mobs": 11205,
-        "quests": 893
+        "mobs": 11266,
+        "quests": 904
       },
       "xp": 0
     },
