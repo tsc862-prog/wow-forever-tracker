@@ -251,6 +251,11 @@
           "count": 1,
           "instance": "Stormwind Stockade"
         },
+        "15031": {
+          "boss": "Baron Rivendare",
+          "count": 1,
+          "instance": "Stratholme"
+        },
         "6140": {
           "boss": "Mekgineer Thermaplugg",
           "count": 1,
@@ -301,8 +306,16 @@
           "name": "Rainstrider Leggings",
           "quality": "RARE"
         },
+        "11823": {
+          "name": "Luminary Kilt",
+          "quality": "RARE"
+        },
         "11842": {
           "name": "Lead Surveyor's Mantle",
+          "quality": "RARE"
+        },
+        "13205": {
+          "name": "Rhombeard Protector",
           "quality": "RARE"
         },
         "16722": {
@@ -315,6 +328,14 @@
         },
         "18309": {
           "name": "Gloves of Restoration",
+          "quality": "RARE"
+        },
+        "18510": {
+          "name": "Hide of the Wild",
+          "quality": "EPIC"
+        },
+        "18741": {
+          "name": "Morlune's Bracer",
           "quality": "RARE"
         },
         "20505": {
@@ -351,6 +372,10 @@
         },
         "274641": {
           "name": "Theka's Last Breath",
+          "quality": "RARE"
+        },
+        "276404": {
+          "name": "Masterwork Crimson Hammer",
           "quality": "RARE"
         },
         "276743": {
@@ -402,7 +427,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798765684000,
+      "last_login": 1798837894000,
       "level": 60,
       "professions": {
         "Blacksmithing": 247,
@@ -415,9 +440,9 @@
       "raids": {},
       "reputations": {
         "Argent Dawn": {
-          "name": "Neutral",
-          "raw": 1377,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3080,
+          "tier": 4
         },
         "Azeroth Commerce Authority": {
           "name": "Neutral",
@@ -535,20 +560,20 @@
           "tier": 3
         }
       },
-      "spec": "Protection",
+      "spec": "Holy",
       "stats": {
         "critters": 110,
         "deaths": 51,
-        "drinks": 381,
-        "flights": 162,
+        "drinks": 416,
+        "flights": 166,
         "food": 107,
         "health_potions": 99,
-        "hearths": 72,
+        "hearths": 75,
         "honorable_kills": 50,
-        "killing_blows": 4324,
-        "mana_potions": 35,
-        "mobs": 11266,
-        "quests": 904
+        "killing_blows": 4343,
+        "mana_potions": 43,
+        "mobs": 11779,
+        "quests": 905
       },
       "xp": 0
     },
