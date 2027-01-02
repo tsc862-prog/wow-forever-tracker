@@ -256,6 +256,11 @@
           "count": 1,
           "instance": "Stormwind Stockade"
         },
+        "15030": {
+          "boss": "Darkmaster Gandling",
+          "count": 1,
+          "instance": "Scholomance"
+        },
         "15031": {
           "boss": "Baron Rivendare",
           "count": 2,
@@ -285,6 +290,11 @@
           "boss": "Durgen Dirgehammer",
           "count": 1,
           "instance": "Hall of Thanes"
+        },
+        "63574": {
+          "boss": "Nanaya",
+          "count": 1,
+          "instance": "Shaper's Terrace"
         },
         "63575": {
           "boss": "Blazeroar",
@@ -321,6 +331,10 @@
         },
         "13205": {
           "name": "Rhombeard Protector",
+          "quality": "RARE"
+        },
+        "16696": {
+          "name": "Devout Belt",
           "quality": "RARE"
         },
         "16722": {
@@ -371,6 +385,10 @@
           "name": "Explorer's League Dustcover",
           "quality": "RARE"
         },
+        "272436": {
+          "name": "Libram of Economy",
+          "quality": "RARE"
+        },
         "273297": {
           "name": "Goblin Hammer",
           "quality": "RARE"
@@ -401,6 +419,14 @@
         },
         "279850": {
           "name": "Curio-Adorned Necklace",
+          "quality": "RARE"
+        },
+        "279931": {
+          "name": "Lost Researcher's Hood",
+          "quality": "RARE"
+        },
+        "280027": {
+          "name": "Crownroar Chestplate",
           "quality": "RARE"
         },
         "281321": {
@@ -440,7 +466,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798853359000,
+      "last_login": 1798867059000,
       "level": 60,
       "professions": {
         "Blacksmithing": 247,
@@ -454,7 +480,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4584,
+          "raw": 5404,
           "tier": 4
         },
         "Azeroth Commerce Authority": {
@@ -494,7 +520,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 11015,
+          "raw": 11140,
           "tier": 5
         },
         "Everlook": {
@@ -514,12 +540,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 15027,
+          "raw": 15152,
           "tier": 5
         },
         "Ironforge": {
           "name": "Revered",
-          "raw": 21593,
+          "raw": 21943,
           "tier": 6
         },
         "Kirin Tor": {
@@ -554,7 +580,7 @@
         },
         "Stormwind": {
           "name": "Revered",
-          "raw": 22210,
+          "raw": 22485,
           "tier": 6
         },
         "Thorium Brotherhood": {
@@ -575,18 +601,18 @@
       },
       "spec": "Holy",
       "stats": {
-        "critters": 114,
-        "deaths": 51,
-        "drinks": 432,
-        "flights": 170,
+        "critters": 131,
+        "deaths": 52,
+        "drinks": 449,
+        "flights": 171,
         "food": 107,
-        "health_potions": 99,
-        "hearths": 76,
+        "health_potions": 100,
+        "hearths": 78,
         "honorable_kills": 50,
-        "killing_blows": 4355,
-        "mana_potions": 46,
-        "mobs": 12164,
-        "quests": 914
+        "killing_blows": 4370,
+        "mana_potions": 48,
+        "mobs": 12445,
+        "quests": 920
       },
       "xp": 0
     },
