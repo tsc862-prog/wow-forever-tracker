@@ -246,6 +246,11 @@
           "count": 1,
           "instance": "Blackrock Depths"
         },
+        "1096": {
+          "boss": "General Drakkisath",
+          "count": 1,
+          "instance": "Upper Blackrock Spire"
+        },
         "15029": {
           "boss": "Bazil Thredd",
           "count": 1,
@@ -253,7 +258,7 @@
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 1,
+          "count": 2,
           "instance": "Stratholme"
         },
         "6140": {
@@ -338,6 +343,10 @@
           "name": "Morlune's Bracer",
           "quality": "RARE"
         },
+        "19812": {
+          "name": "Rune of the Dawn",
+          "quality": "RARE"
+        },
         "20505": {
           "name": "Chivalrous Signet",
           "quality": "RARE"
@@ -376,6 +385,10 @@
         },
         "276404": {
           "name": "Masterwork Crimson Hammer",
+          "quality": "RARE"
+        },
+        "276434": {
+          "name": "Black Guard Skullcap",
           "quality": "RARE"
         },
         "276743": {
@@ -427,7 +440,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798837894000,
+      "last_login": 1798853359000,
       "level": 60,
       "professions": {
         "Blacksmithing": 247,
@@ -441,7 +454,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 3080,
+          "raw": 4584,
           "tier": 4
         },
         "Azeroth Commerce Authority": {
@@ -461,7 +474,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5830,
+          "raw": 5980,
           "tier": 4
         },
         "Brotherhood of the Horse": {
@@ -481,17 +494,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10962,
+          "raw": 11015,
           "tier": 5
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5914,
+          "raw": 6064,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6921,
+          "raw": 7071,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -501,12 +514,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 14975,
+          "raw": 15027,
           "tier": 5
         },
         "Ironforge": {
           "name": "Revered",
-          "raw": 21541,
+          "raw": 21593,
           "tier": 6
         },
         "Kirin Tor": {
@@ -521,12 +534,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6579,
+          "raw": 6729,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5264,
+          "raw": 5414,
           "tier": 4
         },
         "Shen'dralar": {
@@ -541,7 +554,7 @@
         },
         "Stormwind": {
           "name": "Revered",
-          "raw": 22000,
+          "raw": 22210,
           "tier": 6
         },
         "Thorium Brotherhood": {
@@ -562,18 +575,18 @@
       },
       "spec": "Holy",
       "stats": {
-        "critters": 110,
+        "critters": 114,
         "deaths": 51,
-        "drinks": 416,
-        "flights": 166,
+        "drinks": 432,
+        "flights": 170,
         "food": 107,
         "health_potions": 99,
-        "hearths": 75,
+        "hearths": 76,
         "honorable_kills": 50,
-        "killing_blows": 4343,
-        "mana_potions": 43,
-        "mobs": 11779,
-        "quests": 905
+        "killing_blows": 4355,
+        "mana_potions": 46,
+        "mobs": 12164,
+        "quests": 914
       },
       "xp": 0
     },
