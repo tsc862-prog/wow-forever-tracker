@@ -243,7 +243,7 @@
         },
         "1095": {
           "boss": "Emperor Dagran Thaurissan",
-          "count": 1,
+          "count": 2,
           "instance": "Blackrock Depths"
         },
         "1096": {
@@ -273,7 +273,7 @@
         },
         "6144": {
           "boss": "Shade of Eranikus",
-          "count": 1,
+          "count": 2,
           "instance": "Sunken Temple"
         },
         "6145": {
@@ -323,6 +323,10 @@
         },
         "11823": {
           "name": "Luminary Kilt",
+          "quality": "RARE"
+        },
+        "11832": {
+          "name": "Burst of Knowledge",
           "quality": "RARE"
         },
         "11842": {
@@ -480,7 +484,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 5404,
+          "raw": 5654,
           "tier": 4
         },
         "Azeroth Commerce Authority": {
@@ -520,7 +524,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 11140,
+          "raw": 11377,
           "tier": 5
         },
         "Everlook": {
@@ -540,12 +544,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 15152,
+          "raw": 15390,
           "tier": 5
         },
         "Ironforge": {
           "name": "Revered",
-          "raw": 21943,
+          "raw": 22293,
           "tier": 6
         },
         "Kirin Tor": {
@@ -580,7 +584,7 @@
         },
         "Stormwind": {
           "name": "Revered",
-          "raw": 22485,
+          "raw": 22722,
           "tier": 6
         },
         "Thorium Brotherhood": {
@@ -590,7 +594,7 @@
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -2310,
+          "raw": -1123,
           "tier": 2
         },
         "Wildhammer Clan": {
@@ -601,18 +605,18 @@
       },
       "spec": "Holy",
       "stats": {
-        "critters": 131,
+        "critters": 146,
         "deaths": 52,
-        "drinks": 449,
-        "flights": 171,
+        "drinks": 460,
+        "flights": 175,
         "food": 107,
         "health_potions": 100,
-        "hearths": 78,
+        "hearths": 79,
         "honorable_kills": 50,
-        "killing_blows": 4370,
-        "mana_potions": 48,
-        "mobs": 12445,
-        "quests": 920
+        "killing_blows": 4444,
+        "mana_potions": 52,
+        "mobs": 13237,
+        "quests": 924
       },
       "xp": 0
     },
